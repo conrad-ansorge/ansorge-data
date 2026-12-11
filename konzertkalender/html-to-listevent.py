@@ -753,6 +753,109 @@ def _top_level_splits(txt, a, b):
     return out
 
 
+# Sammelangaben: 'Sonaten opp. 31/2, 53' / 'Etüden E-Dur, c-Moll' / 'Impromptu Fis-Dur und
+# Ballade As-Dur' -> je Werk ein <rs type="work">; @n trägt den Normtitel für den Abgleich
+PLURAL_GENRES = {
+    "Sonaten": "Sonate", "Rondos": "Rondo", "Impromptus": "Impromptu", "Etüden": "Etüde",
+    "Etuden": "Etude", "Études": "Étude", "Etudes": "Etude", "Préludes": "Prélude",
+    "Preludes": "Prelude", "Präludien": "Präludium", "Nocturnes": "Nocturne",
+    "Notturnos": "Notturno", "Valses": "Valse", "Walzer": "Walzer", "Mazurken": "Mazurka",
+    "Mazurkas": "Mazurka", "Polonaisen": "Polonaise", "Balladen": "Ballade",
+    "Bagatellen": "Bagatelle", "Intermezzi": "Intermezzo", "Capricen": "Caprice",
+    "Scherzi": "Scherzo", "Rhapsodien": "Rhapsodie", "Romanzen": "Romanze",
+    "Quartette": "Quartett", "Symphonien": "Symphonie", "Sinfonien": "Sinfonie",
+    "Klaviersonaten": "Klaviersonate", "Sonate": "Sonate",
+}
+_PL = "|".join(sorted(map(re.escape, PLURAL_GENRES), key=len, reverse=True))
+_OPNUM = r"(?:op\.\s*)?(\d+\w?(?:\s*(?:/|Nr\.|No\.)\s*\d+)?)"
+_KEY = r"[A-Ha-h](?:is|es|s)?-(?:Dur|Moll|dur|moll)"
+SINGLE_GENRES = ("Sonate|Rondo|Impromptu|Etüde|Etude|Prélude|Präludium|Nocturne|Valse|Walzer|"
+                 "Mazurka|Polonaise|Ballade|Bagatelle|Intermezzo|Scherzo|Rhapsodie|Romanze|"
+                 "Berceuse|Barcarole|Barcarolle|Fantasie|Phantasie|Toccata|Variationen|Fuge|"
+                 "Novellette|Etüden|Sonaten")
+PAIR_WORKS = {frozenset(x) for x in (("Präludium", "Fuge"), ("Prélude", "Fuge"),
+              ("Fantasie", "Fuge"), ("Phantasie", "Fuge"), ("Toccata", "Fuge"),
+              ("Variationen", "Fuge"))}
+
+
+def _list_parts(txt, a, b, start_rx):
+    """Teile von txt[a:b], getrennt durch ', ' oder ' und ' (außerhalb von Klammern),
+    wenn jeder weitere Teil mit start_rx beginnt; sonst None."""
+    cuts, end = [a], b
+    for m in re.finditer(r",\s*|\s+(?:und|u\.|&)\s+", txt[a:b]):
+        s_, e_ = a + m.start(), a + m.end()
+        if not _balanced(txt[a:s_]):
+            continue
+        if re.match(start_rx, txt[e_:b]):
+            cuts += [s_, e_]
+        elif len(cuts) > 1:
+            end = s_   # 'op. 25/12 c-Moll, polnische Lieder …': die Liste endet hier
+            break
+    if len(cuts) == 1:
+        return None
+    cuts.append(end)
+    parts = [(cuts[i], cuts[i + 1]) for i in range(0, len(cuts), 2)]
+    return parts if end == b else parts + [("rest", end)]
+
+
+def _collection_spans(txt, a, b):
+    """Spannen (s, e, 'work', Normtitel) für eine Sammelangabe, sonst None."""
+    def rest(parts):
+        """Text nach dem Ende der Liste wieder als Werk(e) auszeichnen."""
+        if parts and parts[-1][0] == "rest":
+            r0 = parts.pop()[1]
+            while r0 < b and txt[r0] in " ,;":
+                r0 += 1
+            return (_collection_spans(txt, r0, b) or [(*_strip_span(txt, r0, b), "work", None)]) \
+                if r0 < b else []
+        return []
+    seg = txt[a:b]
+    m = re.match(r"(" + _PL + r")\s+(?:in\s+)?(?:opp?\.\s*)?", seg)
+    if m:
+        singular = PLURAL_GENRES[m.group(1)]
+        body = a + m.end()
+        # Opuszahlen: 'Sonaten opp. 31/2 d-Moll, 109 E-Dur', 'Sonaten op. 109, op. 27 Nr. 2'
+        if re.match(_OPNUM, txt[body:b]) and re.search(r"\bopp?\.", seg):
+            parts = _list_parts(txt, body, b, r"(?:op\.\s*)?\d")
+            if parts:
+                tail = rest(parts)
+                out = []
+                for i, (ps, pe) in enumerate(parts):
+                    num = re.match(_OPNUM, txt[ps:pe])
+                    if not num:
+                        return None
+                    key = re.search(_KEY, txt[ps:pe])
+                    n = f"{singular} op. {num.group(1)}" + (f" {key.group(0)}" if key else "")
+                    s0, e0 = _strip_span(txt, a if i == 0 else ps, pe)
+                    out.append((s0, e0, "work", n))
+                return out + tail
+        # Tonarten: 'Etüden E-Dur, c-Moll', 'Impromptus f-Moll, G-Dur, C-Dur'
+        if re.match(_KEY, txt[body:b]):
+            parts = _list_parts(txt, body, b, _KEY)
+            if parts:
+                tail = rest(parts)
+                out = []
+                for i, (ps, pe) in enumerate(parts):
+                    key = re.match(_KEY, txt[ps:pe])
+                    if not key:
+                        return None
+                    s0, e0 = _strip_span(txt, a if i == 0 else ps, pe)
+                    out.append((s0, e0, "work", f"{singular} {key.group(0)}"))
+                return out + tail
+    # zwei Gattungen: 'Impromptu Fis-Dur und Ballade As-Dur' (nicht 'Präludium und Fuge')
+    m = re.match(r"(" + SINGLE_GENRES + r")\b", seg)
+    if m:
+        parts = _list_parts(txt, a, b, r"(?:" + SINGLE_GENRES + r")\b")
+        tail = rest(parts) if parts else []
+        if parts and len(parts) == 2:
+            g2 = re.match(SINGLE_GENRES, txt[parts[1][0]:b]).group(0)
+            if frozenset((m.group(1), g2)) in PAIR_WORKS:
+                return None
+        if parts:
+            return [(*_strip_span(txt, ps, pe), "work", None) for ps, pe in parts] + tail
+    return None
+
+
 def _work_spans(txt, a, b):
     a, b = _strip_span(txt, a, b)
     if a >= b:
@@ -789,7 +892,7 @@ def _work_spans(txt, a, b):
     for pa, pb in pieces:
         pa, pb = _strip_span(txt, pa, pb)
         if pa < pb and re.search(r"\w", txt[pa:pb]):
-            spans.append((pa, pb, "work"))
+            spans += _collection_spans(txt, pa, pb) or [(pa, pb, "work")]
     return spans
 
 
@@ -879,10 +982,11 @@ def add_runs_spans(parent, runs, spans):
     In Werktiteln werden umschließende Anführungszeichen entfernt, innere zu »…«."""
     spans = sorted(spans)
     txt = plain(runs)
+    spans = [sp if len(sp) > 3 else (*sp, None) for sp in spans]
     strip_quotes = {sp for sp in spans if sp[2] == "work" and fully_quoted(txt[sp[0]:sp[1]])}
     # Runs an Spannengrenzen (und um zu entfernende Anführungszeichen) zerschneiden
-    cuts = sorted({p for s, e, _ in spans for p in (s, e)}
-                  | {p for s, e, _ in strip_quotes for p in (s + 1, e - 1)})
+    cuts = sorted({p for sp in spans for p in sp[:2]}
+                  | {p for sp in strip_quotes for p in (sp[0] + 1, sp[1] - 1)})
     pieces = split_runs_keep(runs, cuts)
     pos, si, cur_rs, holder = 0, 0, None, parent
     last = None  # letztes Kind im aktuellen Halter
@@ -893,6 +997,8 @@ def add_runs_spans(parent, runs, spans):
         in_span = si < len(spans) and spans[si][0] <= pos < spans[si][1]
         if in_span and cur_rs is not spans[si]:
             rs = ET.SubElement(parent, T + "rs", type=spans[si][2])
+            if spans[si][3]:
+                rs.set("n", spans[si][3])
             created.append(rs)
             cur_rs, holder, last = spans[si], rs, None
         elif not in_span and cur_rs is not None:
@@ -937,6 +1043,18 @@ PMB_STATS = {"person": [0, 0], "work": [0, 0]}
 
 
 CURRENT_EVENT = [""]  # xml:id des gerade geschriebenen Ereignisses
+ANLASS_COMPOSER = [""]  # 'Beethoven-Abend' -> Komponist für Programmpunkte ohne eigenen
+
+
+def anlass_spans(runs):
+    """Komponisten im Anlass: 'Beethoven-Abend', 'Schubertabend', 'Liszt-Zyklus'."""
+    txt = plain(runs)
+    spans = []
+    for m in re.finditer(r"\b([A-ZÄÖÜ][a-zäöüé]+)(?=[- ]?(?:[Aa]bend|[ZCzc]yklus|[Ff]eier|"
+                         r"[Mm]atinee|[Kk]lavierabend)\b)", txt):
+        if m.group(1) in PMB_PERSONS:
+            spans.append((m.start(1), m.end(1), "person"))
+    return spans
 
 
 def set_pmb_refs(rs_elements):
@@ -954,7 +1072,8 @@ def set_pmb_refs(rs_elements):
             hit = PMB_PERSONS.get(f"{txt}#{CURRENT_EVENT[0]}") or PMB_PERSONS.get(txt)
         else:
             seen_work = True
-            hit = PMB_WORKS.get(("/".join(composers), txt))
+            comp = "/".join(composers) or ANLASS_COMPOSER[0]
+            hit = PMB_WORKS.get((comp, rs.get("n") or txt))
         PMB_STATS[typ][1] += 1
         if hit:
             PMB_STATS[typ][0] += 1
@@ -1067,6 +1186,13 @@ def load_place_table(path, key):
 PMB_ORTE = load_place_table(HERE / "pmb-orte.csv", lambda r: r["ort"])
 PMB_VENUES = load_place_table(HERE / "pmb-veranstaltungsorte.csv",
                               lambda r: (r["ort"], r["veranstaltungsort"]))
+# temporäre IDs (ansorge_v_XXX) für Veranstaltungsorte, die noch nicht in der PMB sind
+TEMP_VENUES = {}
+if (HERE / "pmb-veranstaltungsorte.csv").exists():
+    with open(HERE / "pmb-veranstaltungsorte.csv", encoding="utf-8") as _f:
+        TEMP_VENUES = {(r["ort"], r["veranstaltungsort"]): r["temp_id"] for r in csv.DictReader(_f)
+                       if r.get("temp_id", "").strip() and not r.get("pmb", "").strip()}
+PMB_STATS["venue (temporär)"] = [0, 0]
 PMB_STATS["ort"] = [0, 0]
 PMB_STATS["venue"] = [0, 0]
 
@@ -1131,6 +1257,12 @@ def add_place(pn, runs):
             hit = PMB_ORTE.get(txt[s:e])
         else:
             hit = PMB_VENUES.get((city_txt, txt[s:e]))
+            temp = TEMP_VENUES.get((city_txt, txt[s:e]))
+            if not hit:
+                PMB_STATS["venue (temporär)"][1] += 1
+            if not hit and temp:
+                el.set("ref", "#" + temp)
+                PMB_STATS["venue (temporär)"][0] += 1
         PMB_STATS[kind][1] += 1
         if hit:
             PMB_STATS[kind][0] += 1
@@ -1236,9 +1368,13 @@ def write_tei(records, out_path):
                 ET.SubElement(desc, T + "rs", type="fluegel").text = fluegel
 
         anlass = field_runs(rec.cells["anlass"])
+        ANLASS_COMPOSER[0] = ""
         if anlass:
             d = ET.SubElement(desc, T + "desc", type="anlass")
-            add_runs(d, anlass)
+            aspans = anlass_spans(anlass)
+            add_runs_spans(d, anlass, aspans)
+            names = {plain(anlass)[s:e] for s, e, _ in aspans}
+            ANLASS_COMPOSER[0] = names.pop() if len(names) == 1 else ""
 
         prog = program_items(rec.cells["programm"])
         if prog:

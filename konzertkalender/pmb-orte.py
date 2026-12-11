@@ -34,9 +34,9 @@ XID = "{http://www.w3.org/XML/1998/namespace}id"
 
 ORT_FIELDS = ["ort", "anzahl", "pmb", "pmb_name", "pmb_typ", "liegt_in", "sicherheit",
               "methode", "kandidaten", "manuell"]
-VENUE_FIELDS = ["ort", "veranstaltungsort", "anzahl", "pmb", "pmb_name", "pmb_typ",
+VENUE_FIELDS = ["ort", "veranstaltungsort", "anzahl", "pmb", "temp_id", "pmb_name", "pmb_typ",
                 "sicherheit", "methode", "kandidaten", "manuell"]
-NEW_FIELDS = ["pmb", "name", "liegt_in_pmb", "liegt_in", "im_kalender", "anzahl",
+NEW_FIELDS = ["pmb", "id", "name", "typ", "liegt_in_pmb", "liegt_in", "im_kalender", "anzahl",
               "konzerte", "anmerkung"]  # im_kalender: alle Schreibweisen, durch ' | ' getrennt
 
 # Siedlungen und Verwaltungseinheiten (GeoNames-Klassen P und A, PMB-Typen)
@@ -75,12 +75,37 @@ ORT_IDS = {
     "morchenstern": "349509",    # Smržovka
     "oberleutensdorf": "299035",  # Litvínov
     "blankenburg/harz": "54027",
+    "blankenburg": "54027",     # nicht Blankenburg bei Berlin (623894)
     "pankow": "17871",           # Berlin-Pankow
     "berlin pankow": "17871",
     "berlin": "168",
     "orange": "8028",            # Orange, New Jersey (Llewellyn Park)
     "graz a": "860",             # der in der PMB übliche Graz-Eintrag
 }
+# Vorschlag für den PMB-Ortstyp eines neuen Veranstaltungsorts (erster Treffer gilt)
+VENUE_TYPES = [
+    (r"\bbei\b|Hauskonzert|\bHaus [A-Z]|Villa|Wohnung|home of", "Wohngebäude (K.WHS)"),
+    (r"H[oô]tel|Hof\b|Gasthof|Gasthaus|Etablissement|Restaurant|Schützenhaus|Kasino|Casino",
+     "Gastgewerbegebäude (K.GGW)"),
+    (r"Theater|Oper|Schauspiel", "Theater (K.THE)"),
+    (r"Kirche|Dom\b|Münster\b", "Kirche (K.KRC)"),
+    (r"Schloss|Palais|Residenz", "Schloss (K.SLS)"),
+    (r"Aula|Universität|Gymnasium|Lyzeum|Schule|Hochschule|Conservatori|Konservatori|College|Seminar",
+     "Schule (K.SCH)"),
+    (r"Rathaus", "Rathaus (K.RTH)"),
+    (r"Sender|Rundfunk|Funkhaus", "Rundfunk"),
+    (r"Konzert|Konzer|Concert|Tonhalle|Musik|Philharmon|(?i:saal|säle|sale|halle|hall\b)",
+     "Konzertsaal (K.KNZ)"),
+]
+
+
+def venue_type(name):
+    for rx, t in VENUE_TYPES:
+        if re.search(rx, name):
+            return t
+    return "Veranstaltungsgebäude (K.VSB)"
+
+
 # Hinweise für die Liste der fehlenden Orte
 ORT_NOTES = {
     "halberstadt u blankenburg": "zwei Orte, beide in der PMB: Halberstadt 50762, Blankenburg 54027",
@@ -132,7 +157,9 @@ def load_places(path):
                   for l in el.findall(f"{N}location[@type='located_in_place']")
                   if l.find(N + "placeName") is not None]
         idno = {i.get("subtype"): i.text for i in el.findall(N + "idno")}
+        temp = re.search(r"(ansorge_v_\d+)", idno.get("ansorge") or "")
         places[pid] = {
+            "temp": temp.group(1) if temp else "",
             "names": list(dict.fromkeys(names)),
             "typ": el.findtext(f"{N}desc[@type='entity_type']") or "",
             "within": [w for w in within if w],
@@ -397,7 +424,7 @@ def apply_new_numbers():
 
 
 def main():
-    src = Path(sys.argv[1]) if len(sys.argv) > 1 else HERE.parent / "listplace.xml"
+    src = Path(sys.argv[1]) if len(sys.argv) > 1 else HERE / "listplace.xml"
     apply_new_numbers()
     idx = PlaceIndex(load_places(src))
     orte, venues, konzerte = collect()
@@ -422,8 +449,22 @@ def main():
     write(ORT_CSV, ORT_FIELDS, ort_rows)
 
     manual = read_manual(VENUE_CSV, lambda r: (r["ort"], r["veranstaltungsort"]))
+    old_temp = {}
+    if VENUE_CSV.exists():
+        with open(VENUE_CSV, encoding="utf-8") as f:
+            old_temp = {(r["ort"], r["veranstaltungsort"]): r.get("temp_id", "")
+                        for r in csv.DictReader(f) if r.get("temp_id")}
+    # in die PMB importierte Veranstaltungsorte: idno 'ansorge_v_XXX' -> pmb-ID
+    temp_pmb = {p["temp"]: pid for pid, p in idx.P.items() if p["temp"]}
     venue_rows = []
     for (o, v), n in sorted(venues.items(), key=lambda x: (x[0][0], x[0][1])):
+        temp = old_temp.get((o, v), "")
+        if temp in temp_pmb and not (o, v) in manual:
+            pid = temp_pmb[temp]
+            manual[(o, v)] = {"ort": o, "veranstaltungsort": v, "pmb": pid, "temp_id": "",
+                              "pmb_name": idx.P[pid]["names"][0], "pmb_typ": idx.P[pid]["typ"],
+                              "sicherheit": "sicher", "methode": f"importiert ({temp})",
+                              "kandidaten": "", "manuell": "ja"}
         if (o, v) in manual:
             r = manual[(o, v)] | {"anzahl": n}
         else:
@@ -442,19 +483,21 @@ def main():
                  "sicherheit": cert, "methode": method, "kandidaten": " | ".join(cands),
                  "manuell": ""}
         venue_rows.append(r)
-    write(VENUE_CSV, VENUE_FIELDS, venue_rows)
 
     # Liste zum Anlegen: Schreibvarianten desselben Saals (gleiche Stadt, gleiche
     # Kernwörter) werden zu einer Zeile zusammengefasst
     groups = []   # [art, stadt-pmb, stadt-text, schlüssel, {variante: anzahl}, daten]
-    def add(art, city_pmb, city, key, variant, n, dates):
+    def add(art, city_pmb, city, key, variant, n, dates, row=None):
         for g in groups:
             if g[0] == art and (g[1] or g[2]) == (city_pmb or city) and \
                     (g[3] == key or (key and g[3] and idx.contains(g[3], key))):
                 g[4][variant] = g[4].get(variant, 0) + n
                 g[5] += dates
+                if row is not None:
+                    g[6].append(row)
                 return
-        groups.append([art, city_pmb, city, key, {variant: n}, list(dates)])
+        groups.append([art, city_pmb, city, key, {variant: n}, list(dates),
+                       [row] if row is not None else []])
     for r in ort_rows:
         if not r["pmb"] and r["methode"] != "kein Ort":
             add("Ort", "", "", ort_key(re.sub(r"\s*\(.*?\)|,\s*[A-Z]{2}\b", "", r["ort"])).replace("-", " "), r["ort"],
@@ -463,18 +506,41 @@ def main():
         if not r["pmb"]:
             add("Veranstaltungsort", ort_id.get(r["ort"], ""), r["ort"],
                 "".join(idx.venue_tokens(r["veranstaltungsort"])), r["veranstaltungsort"],
-                int(r["anzahl"]), konzerte[("venue", r["ort"], r["veranstaltungsort"])])
+                int(r["anzahl"]), konzerte[("venue", r["ort"], r["veranstaltungsort"])], r)
+    # temporäre IDs ansorge_v_XXX: bestehende behalten, neue fortlaufend vergeben
+    used = [int(t.split("_")[-1]) for t in old_temp.values() if re.fullmatch(r"ansorge_v_\d+", t)]
+    counter = max(used, default=0)
+    def display_city(g):
+        return idx.P[g[1]]["names"][0] if g[1] in idx.P else g[2]
+    groups.sort(key=lambda g: (g[0] != "Ort", display_city(g), -sum(g[4].values()),
+                               max(g[4], key=lambda v: (g[4][v], -len(v)))))
     new = []
-    for art, city_pmb, city, key, variants, dates in groups:
+    for art, city_pmb, city, key, variants, dates, rows in groups:
+        temp = ""
+        if art == "Veranstaltungsort":
+            known = sorted({old_temp[(r["ort"], r["veranstaltungsort"])] for r in rows
+                            if (r["ort"], r["veranstaltungsort"]) in old_temp})
+            if known:
+                temp = known[0]
+            else:
+                counter += 1
+                temp = f"ansorge_v_{counter:03d}"
+            for r in rows:
+                r["temp_id"] = temp
         name = max(variants, key=lambda v: (variants[v], -len(v)))
-        new.append({"name": re.sub(r"^(?:im|in der|in)\s+", "", name),
+        name = re.sub(r"^(?:im|in der|in)\s+", "", name)
+        new.append({"id": temp, "name": name,
+                    "typ": venue_type(name) if art == "Veranstaltungsort" else "",
                     "liegt_in_pmb": city_pmb,
                     "liegt_in": idx.P[city_pmb]["names"][0] if city_pmb in idx.P else city,  # Anzeige
                     "im_kalender": " | ".join(sorted(variants)),
                     "anzahl": sum(variants.values()),
                     "konzerte": ", ".join(sorted(set(dates))[:6]),
                     "anmerkung": ORT_NOTES.get(ort_key(name).replace("-", " "), "")})
-    new.sort(key=lambda r: (bool(r["liegt_in"]), r["liegt_in"], -r["anzahl"], r["name"]))
+    for r in venue_rows:
+        if r["pmb"]:
+            r["temp_id"] = ""   # PMB-Nummer ersetzt die temporäre ID
+    write(VENUE_CSV, VENUE_FIELDS, venue_rows)
     write(NEW_CSV, NEW_FIELDS, new)
 
     def stats(rows):
