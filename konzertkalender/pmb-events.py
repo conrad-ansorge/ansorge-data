@@ -13,14 +13,14 @@ sind keine Veranstaltungen und fehlen.
                          Datum mit dem ersten Tag: '[1889/90]<1889-01-01>'
   person                 r1256 (mitwirkend): Conrad Ansorge, außer bei 'ohne CA'
   place                  r1202 (Veranstaltungsort von): Saal, sonst Ort
-  work                   r1201 (ist Aufführung von): Werke im Programm; Zuordnungen mit
-                         cert="low" nur mit --mit-unsicheren, sonst in notes
+  work                   r1201 (ist Aufführung von): Werke im Programm, auch unsichere
+                         Zuordnungen (cert="low")
   collection             83
   notes                  Uhrzeit, Anlass, Programm, Flügel
   references             Quellen
 
 Aufruf:
-  python3 pmb-events.py [--mit-unsicheren] [listevent.xml] [ansorge_events.csv]
+  python3 pmb-events.py [listevent.xml] [ansorge_events.csv]
 """
 import calendar
 import csv
@@ -82,12 +82,11 @@ def date_written(ev, d):
 
 
 def main():
-    args = [a for a in sys.argv[1:] if not a.startswith("--")]
-    with_low = "--mit-unsicheren" in sys.argv
+    args = sys.argv[1:]
     src = Path(args[0]) if args else HERE.parent / "data" / "indices" / "listevent.xml"
     out = Path(args[1]) if len(args) > 1 else HERE / "ansorge_events.csv"
     root = ET.parse(src).getroot()
-    rows, stats = [], {"ohne Ansorge": 0, "ohne Ort": 0, "Werke": 0, "Werke unsicher": 0}
+    rows, stats = [], {"ohne Ansorge": 0, "ohne Ort": 0, "Werke": 0}
     for ev in root.iter(N + "event"):
         if ev.get("type") == "kommentar":
             continue
@@ -108,11 +107,8 @@ def main():
         stats["ohne Ansorge"] += ohne_ca
         items = list(desc.iter(N + "item"))
         works = [w for i in items for w in i.findall(f"{N}rs[@type='work']") if pmb(w)]
-        sure = uniq(pmb(w) for w in works if with_low or w.get("cert") != "low")
-        low = [w for w in uniq(pmb(w) for w in works if w.get("cert") == "low")
-               if w not in sure]
-        stats["Werke"] += len(sure)
-        stats["Werke unsicher"] += len(low)
+        works = uniq(pmb(w) for w in works)
+        stats["Werke"] += len(works)
 
         label = de_date(ev.get("when")) if date == ev.get("when") else date.split("<")[0]
         name_place = place_text if len(place_text) <= 80 else place_text[:77].rstrip() + "…"
@@ -121,7 +117,6 @@ def main():
             ("Anlass", anlass),
             ("Programm", "; ".join(text(i) for i in items)),
             ("Flügel", text(desc.find(f"{N}rs[@type='fluegel']"))),
-            ("Unsichere Werkzuordnungen (PMB)", ", ".join(low)),
         ]
         rows.append({
             "domain": DOMAIN,
@@ -131,7 +126,7 @@ def main():
             "start_date_written": date,
             "person": "" if ohne_ca else f"r{REL_PERSON}:{ANSORGE}{rel_date}",
             "place": "|".join(f"r{REL_PLACE}:{p}{rel_date}" for p in places),
-            "work": "|".join(f"r{REL_WORK}:{w}{rel_date}" for w in sure),
+            "work": "|".join(f"r{REL_WORK}:{w}{rel_date}" for w in works),
             "collection": COLLECTION,
             "notes": "\n".join(f"{k}: {v}" for k, v in notes if v),
             "references": "; ".join(text(b) for b in ev.iter(N + "bibl")),
@@ -145,8 +140,7 @@ def main():
         w.writeheader()
         w.writerows(rows)
     print(f"{out.name}: {len(rows)} Konzerte, {stats['ohne Ansorge']} ohne Ansorge, "
-          f"{stats['ohne Ort']} ohne Ort, {stats['Werke']} Werkbeziehungen"
-          + ("" if with_low else f", {stats['Werke unsicher']} unsichere nur in notes"))
+          f"{stats['ohne Ort']} ohne Ort, {stats['Werke']} Werkbeziehungen")
 
 
 if __name__ == "__main__":
