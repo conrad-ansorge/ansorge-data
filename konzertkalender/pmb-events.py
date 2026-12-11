@@ -10,7 +10,7 @@ sind keine Veranstaltungen und fehlen.
   name                   'Konzert, <Ort>, <Datum>'
   kind                   Konzert
   start_date_written     ISO-Datum; erschlossene oder unsichere Daten als geschriebenes
-                         Datum mit frühestem und spätestem Tag: '[1889/90]<1889-01-01,…>'
+                         Datum mit dem ersten Tag: '[1889/90]<1889-01-01>'
   person                 r1256 (mitwirkend): Conrad Ansorge, außer bei 'ohne CA'
   place                  r1202 (Veranstaltungsort von): Saal, sonst Ort
   work                   r1201 (ist Aufführung von): Werke im Programm; Zuordnungen mit
@@ -78,11 +78,7 @@ def date_written(ev, d):
     uncertain = "[" in written or "?" in written or d.get("cert") == "low" or not when
     if not uncertain:
         return when
-    first = span(when or ev.get("notBefore"))[0]
-    last = span(when or ev.get("notAfter"))[1]
-    if first == last:
-        return f"{written}<{first}>"
-    return f"{written}<{first},{first},{last}>"
+    return f"{written}<{span(when or ev.get('notBefore'))[0]}>"
 
 
 def main():
