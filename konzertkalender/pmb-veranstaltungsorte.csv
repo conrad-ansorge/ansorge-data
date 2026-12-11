@@ -1,419 +1,419 @@
-ort,veranstaltungsort,anzahl,pmb,pmb_name,pmb_typ,sicherheit,methode,kandidaten,manuell
-,Münchener Volkstheater,1,290367,Münchener Volkstheater,,sicher,manuell,,ja
-Aachen,Städtisches Konzerhaus,1,,,,,kein Treffer,,
-Aachen,im Burtscheider Kurhause,1,,,,,kein Treffer,,
-Allenstein,im Saale des Deutschen Hauses,1,,,,,kein Treffer,,
-Altenburg,im Saale der Concordia,1,,,,,kein Treffer,,
-Anklam,Frenzelscher Saal Anklamer Konzert-Verein,1,,,,,kein Treffer,,
-Annaberg[- Buchholz],Friedrichsaal,1,,,,,kein Treffer,,
-Arnau,im Saale „Zum schwarzen Ross“,1,,,,,kein Treffer,,
-Arnau (a. d. Elbe),Turnhalle,1,,,,,kein Treffer,,
-Augsburg,Börsensaal,3,,,,,kein Treffer,,
-Aussig,Stadttheater,1,,,,,kein Treffer,,
-Aussig,im Großen Saale der Aussiger Volksbücherei,1,,,,,kein Treffer,,
-Aussig,im Großen Saale der Volksbücherei,1,,,,,kein Treffer,,
-Bad Kissingen,Regentenbau Großer Saal,1,,,,,kein Treffer,,
-Bad Kreuznach,Kur-Saal,1,,,,,kein Treffer,,
-Belgard [Pommern],Falks Gesellschafts-haus,1,,,,,Ort neu in PMB,,
-Bergen,Koncert-Palaeet,1,,,,,kein Treffer,,
-Bergen,Museets store Sal,2,,,,,kein Treffer,,
-Berlin,Admiralpalast [sic],1,186059,Admiralspalast,Veranstaltungsgebäude (K.VSB),sicher,Name in Stadt,186059 Admiralspalast [Veranstaltungsgebäude (K.VSB)] in Berlin (0.96),
-Berlin,Architektenhaus Wilhelmstr. 92/93,1,,,,,kein Treffer,,
-Berlin,"Architektenhaus, Wilhelmstr. 92–93",1,,,,,kein Treffer,,
-Berlin,Aula des Realgymnasiums (Drakelstr.),1,,,,,kein Treffer,,
-Berlin,Bachsaal,1,,,,,kein Treffer,,
-Berlin,Bechstein-Saal,2,92160,Bechsteinsaal,Veranstaltungsgebäude (K.VSB),unsicher,Name in Stadt,92160 Bechsteinsaal [Veranstaltungsgebäude (K.VSB)] in Berlin (1.00) | 407136 Bechstein-Saal [Veranstaltungsgebäude (K.VSB)] in Berlin (1.00),
-Berlin,Bechsteinsaal,4,92160,Bechsteinsaal,Veranstaltungsgebäude (K.VSB),unsicher,Name in Stadt,92160 Bechsteinsaal [Veranstaltungsgebäude (K.VSB)] in Berlin (1.00) | 407136 Bechstein-Saal [Veranstaltungsgebäude (K.VSB)] in Berlin (1.00),
-Berlin,Beethoven Saal,1,,,,,kein Treffer,,
-Berlin,Beethoven-Saal,2,,,,,kein Treffer,,
-Berlin,Beethovensaal,37,,,,,kein Treffer,,
-Berlin,Beethovensaal Köthener Str. 32,1,,,,,kein Treffer,,
-Berlin,Beethovensaal Köthener Strasse 32,2,,,,,kein Treffer,,
-Berlin,Blüthner-Saal,10,37725,Blüthner-Saal,Veranstaltungsgebäude (K.VSB),sicher,Name in Stadt,37725 Blüthner-Saal [Veranstaltungsgebäude (K.VSB)] in Tiergarten (1.00),
-Berlin,Blüthner-Saal (Lützowstr. 76),1,37725,Blüthner-Saal,Veranstaltungsgebäude (K.VSB),wahrscheinlich,Name in Stadt,37725 Blüthner-Saal [Veranstaltungsgebäude (K.VSB)] in Tiergarten (0.80),
-Berlin,Blüthnersaal,19,37725,Blüthner-Saal,Veranstaltungsgebäude (K.VSB),sicher,Name in Stadt,37725 Blüthner-Saal [Veranstaltungsgebäude (K.VSB)] in Tiergarten (1.00),
-Berlin,Deutschlandsender,1,,,,,kein Treffer,,
-Berlin,Freie Volksbühne,1,739,Freie Volksbühne,Theater (K.THE),sicher,Name in Stadt,739 Freie Volksbühne [Theater (K.THE)] in Berlin (1.00) | 740 Neue Freie Volksbühne [Theater (K.THE)] in Berlin (0.90) | 185925 Volksbühne [Theater (K.THE)] in Berlin (0.80),
-Berlin,"Gr. Saal des Architektenhauses, Wilhelm-Str. 92",1,,,,,kein Treffer,,
-Berlin,Grosser Saal des Architectenhauses (Wilhelmstr. 92/93),1,,,,,kein Treffer,,
-Berlin,"Grosser Saal des Architektenhauses, Wilhelmstr. 92/93",1,,,,,kein Treffer,,
-Berlin,Großer Philharmoniesaal,1,146893,Alte Philharmonie [Berlin],Konzertsaal (K.KNZ),sicher,Name in Stadt,146893 Alte Philharmonie [Berlin] [Konzertsaal (K.KNZ)] in Berlin (0.90),
-Berlin,Haus Ansorge,1,,,,,kein Treffer,,
-Berlin,Klindworthscharwenka-Saal,3,92337,Klindworth-Scharwenka-Saal,Veranstaltungsgebäude (K.VSB),sicher,Name in Stadt,92337 Klindworth-Scharwenka-Saal [Veranstaltungsgebäude (K.VSB)] in Berlin (1.00),
-Berlin,Konzertsaal der Hochschule für Musik,1,,,,,zu schwach,23 Akademische Hochschule für Musik [Universität (K.UNI)] in Berlin (0.64) | 696 Hochschule für Musik und Darstellende Kunst [Universität (K.UNI)] in Berlin (0.64),
-Berlin,Kroll’s Theater,3,,,,,kein Treffer,,
-Berlin,"Künstlerhaus, Bellevuestr. 3",1,,,,,kein Treffer,,
-Berlin,Lessing Museum,1,,,,,kein Treffer,,
-Berlin,Marmorsaal,1,,,,,kein Treffer,,
-Berlin,Meister Saal,1,,,,,kein Treffer,,
-Berlin,Mozartsaal,1,185922,Metropol-Theater,Theater (K.THE),sicher,Name in Stadt,185922 Metropol-Theater [Theater (K.THE)] in Berlin (1.00),
-Berlin,Mozartsaal am Nollendorfplatz,3,185922,Metropol-Theater,Theater (K.THE),wahrscheinlich,Name in Stadt,185922 Metropol-Theater [Theater (K.THE)] in Berlin (0.80),
-Berlin,Neues Theater am Zoo „Landwehrkasino“,1,,,,,kein Treffer,,
-Berlin,Philharmonie,19,146893,Alte Philharmonie [Berlin],Konzertsaal (K.KNZ),sicher,Name in Stadt,146893 Alte Philharmonie [Berlin] [Konzertsaal (K.KNZ)] in Berlin (0.90),
-Berlin,Philharmonie Bernburgerstraße 22/23a,1,,,,,kein Treffer,,
-Berlin,"Reichspräsidentenpalais, Wilhelmstr. 73",1,,,,,kein Treffer,,
-Berlin,Reichssender,1,,,,,kein Treffer,,
-Berlin,Roswitha-Saal des dt. Lyzeums,1,,,,,kein Treffer,,
-Berlin,Saal Bechstein,1,92160,Bechsteinsaal,Veranstaltungsgebäude (K.VSB),unsicher,Name in Stadt,92160 Bechsteinsaal [Veranstaltungsgebäude (K.VSB)] in Berlin (1.00) | 407136 Bechstein-Saal [Veranstaltungsgebäude (K.VSB)] in Berlin (1.00),
-Berlin,Saal der Königl. Hochschule Potsdamerstr. 120,1,,,,,kein Treffer,,
-Berlin,Saal der Sing-Akademie,4,405839,Saal der Berliner Singakademie,Konzertsaal (K.KNZ),sicher,Name in Stadt,405839 Saal der Berliner Singakademie [Konzertsaal (K.KNZ)] in Berlin (1.00),
-Berlin,Saal der Singakademie,11,405839,Saal der Berliner Singakademie,Konzertsaal (K.KNZ),sicher,Name in Stadt,405839 Saal der Berliner Singakademie [Konzertsaal (K.KNZ)] in Berlin (1.00),
-Berlin,Saal des Hôtel de Rome (Unter den Linden 39),1,215,Hotel de Rome,Hotel (K.HTL),wahrscheinlich,Name in Stadt,215 Hotel de Rome [Hotel (K.HTL)] in Berlin (0.80),
-Berlin,Sing-Akademie,3,405839,Saal der Berliner Singakademie,Konzertsaal (K.KNZ),sicher,Name in Stadt,405839 Saal der Berliner Singakademie [Konzertsaal (K.KNZ)] in Berlin (1.00),
-Berlin,Sing-Akademie am Kastanienwäldchen,1,,,,,kein Treffer,,
-Berlin,Singakademie,10,405839,Saal der Berliner Singakademie,Konzertsaal (K.KNZ),sicher,Name in Stadt,405839 Saal der Berliner Singakademie [Konzertsaal (K.KNZ)] in Berlin (1.00),
-Berlin,Singakademie (Am Festungsgraben 2),1,405839,Saal der Berliner Singakademie,Konzertsaal (K.KNZ),wahrscheinlich,Name in Stadt,405839 Saal der Berliner Singakademie [Konzertsaal (K.KNZ)] in Berlin (0.80),
-Berlin,Theater am Nollendorfplatz,1,185922,Metropol-Theater,Theater (K.THE),sicher,Name in Stadt,185922 Metropol-Theater [Theater (K.THE)] in Berlin (1.00),
-Berlin,Tiergartenstr. 10 Hauskonzert bei Commerzienrat Mamroth,1,,,,,kein Treffer,,
-Berlin,Volksbühne / Theater am Bülowplatz,1,185925,Volksbühne,Theater (K.THE),wahrscheinlich,Name in Stadt,185925 Volksbühne [Theater (K.THE)] in Berlin (0.80),
-Berlin,bei Albert Wersche,1,,,,,kein Treffer,,
-Berlin,bei „Staatssekretair von Burkard“,1,,,,,kein Treffer,,
-Berlin,im Blüthner-Saale,1,37725,Blüthner-Saal,Veranstaltungsgebäude (K.VSB),sicher,Name in Stadt,37725 Blüthner-Saal [Veranstaltungsgebäude (K.VSB)] in Tiergarten (1.00),
-Berlin,im Großen Saale der „Neuen Welt“,1,,,,,kein Treffer,,
-Berlin,"im Großen Saale des Architektenhau- ses, Wilhelmstr. 92–93",1,,,,,kein Treffer,,
-Berlin,im Saale der Singakademie,2,405839,Saal der Berliner Singakademie,Konzertsaal (K.KNZ),sicher,Name in Stadt,405839 Saal der Berliner Singakademie [Konzertsaal (K.KNZ)] in Berlin (1.00),
-Berlin,"im Saale des „Türkischen Zelt“, Berliner Strasse 53",1,,,,,kein Treffer,,
-Berlin Blankenburg,Fürstenhof-Saal,1,,,,,Ort neu in PMB,,
-Berlin Pankow,Aula des Lyzeums (Görschstrasse),1,,,,,kein Treffer,,
-Berlin Westend,Nussbaumallee 27,3,,,,,Ort neu in PMB,,
-Berlin-Westend,Saal Restaurant Moritz,1,,,,,Ort neu in PMB,,
-Beuthen,Großer Konzerthaussaal,1,,,,,kein Treffer,,
-Bielefeld,Eintracht,1,,,,,kein Treffer,,
-Bielefeld,Großer Saal der „Eintracht“,1,,,,,kein Treffer,,
-Bielitz,im Großen Schießhaussaale,1,,,,,kein Treffer,,
-Blankenburg,im Fürstenhof-Saale,1,,,,,kein Treffer,,
-Blankenburg/Harz,Fürstenhof-Saal,1,,,,,kein Treffer,,
-Boston,Steinert Hall,2,,,,,kein Treffer,,
-Boston,Tremont Theatre,1,,,,,kein Treffer,,
-Brandenburg a. d. H.,Philharmonischer Verein,1,,,,,kein Treffer,,
-Bratislava,Regierungsgebäude,1,,,,,kein Treffer,,
-Braunschweig,Saal des Hôtel d’Angleterre,1,,,,,kein Treffer,,
-Braunschweig,Saal „Englischer Hof“,1,,,,,kein Treffer,,
-Bremen,Kleiner Saale der UNION,1,,,,,kein Treffer,,
-Bremen,im Grossen Saale des Künstler-Vereins,1,,,,,kein Treffer,,
-Bremen,im Großen Saale der „Union“,2,,,,,kein Treffer,,
-Bremen,"im Großen Saale des MU-SEUM, am Domshof",1,,,,,kein Treffer,,
-Breslau,Börsensaal,3,,,,,kein Treffer,,
-Breslau,Großer Konzerthaussaal,2,,,,,kein Treffer,,
-Breslau,Großer Saal der Neuen Börse,1,,,,,kein Treffer,,
-Breslau,Kammermusiksaal,2,,,,,kein Treffer,,
-Breslau,"Konzerthaus, Kammermusiksaal",1,,,,,kein Treffer,,
-Breslau,Mozartsaal,2,,,,,kein Treffer,,
-Bromberg,im Saale des Civil-Casinos,1,,,,,kein Treffer,,
-Brooklyn,Academy of Music,1,,,,,kein Treffer,,
-Brooklyn,Behr Bros. Hall at 81 Fifth Avenue,3,,,,,kein Treffer,,
-Brooklyn,Historical Hall,2,,,,,kein Treffer,,
-Brüx,Schulturnhalle,2,,,,,kein Treffer,,
-Budapest,Royal Terem,1,,,,,kein Treffer,,
-Buenos-Aires,Prince George’s Hall,7,,,,,kein Treffer,,
-Böhmisch-Trübau,D lnick d m,1,,,,,kein Treffer,,
-Cassel,Großer Stadtparksaal,1,,,,,kein Treffer,,
-Cassel,Hanusch-Saal,1,,,,,kein Treffer,,
-Cassel,Königliches Theater,1,,,,,kein Treffer,,
-Cassel,im Königlichen Schauspiele,2,,,,,kein Treffer,,
-Charlottenburg,Deutsches Opernhaus,1,,,,,kein Treffer,,
-Chemnitz,im Großen Saale der Kasino-Gesellschaft,1,,,,,kein Treffer,,
-Chemnitz,im Saale der Gesellschaft „Eintracht“,1,,,,,kein Treffer,,
-Chemnitz,"im Saale der „Eintracht“, Aue",1,,,,,kein Treffer,,
-Chicago,Central Music-Hall,2,,,,,kein Treffer,,
-Chicago,Fine Arts Theatre,1,,,,,kein Treffer,,
-Coblenz,Städtische Festhalle,1,,,,,kein Treffer,,
-Coburg,Landestheater,1,,,,,kein Treffer,,
-Coburg,im Saale des Gesellschaftshauses,1,,,,,kein Treffer,,
-Cottbus,Gesellschaftshaus von Döring,1,,,,,kein Treffer,,
-Cottbus,Stadttheater,1,,,,,kein Treffer,,
-Cöthen,im Saale des Prinzen von Preussen,1,,,,,kein Treffer,,
-Danzig,Friedrich-Wilhelm-Schützenhaus,1,,,,,kein Treffer,,
-Danzig,Loge Einigkeit,1,,,,,kein Treffer,,
-Danzig,[Deumasaal im Deumahaus],1,,,,,kein Treffer,,
-Dessau,Friedrich-Theater,2,,,,,kein Treffer,,
-Dessau,Herzogliches Hoftheater,1,,,,,kein Treffer,,
-Dessau,Kristallpalast,1,,,,,kein Treffer,,
-Dortmund,Rathaus,1,,,,,kein Treffer,,
-Dortmund,im Saale der Kronenburg,1,,,,,kein Treffer,,
-Dresden,Börsensaal,1,,,,,kein Treffer,,
-Dresden,Harmonie-Gesellschaft,1,,,,,kein Treffer,,
-Dresden,Musenhaussaal,1,,,,,kein Treffer,,
-Dresden,Musiksalon Bertrand Roth,2,,,,,kein Treffer,,
-Dresden,Tonkünstlerverein,1,,,,,kein Treffer,,
-Dresden,im Saale von Braun’s Hôtel (Musenhaus),1,,,,,kein Treffer,,
-Dresden,„In C. Bach’s Etablissement“,1,,,,,kein Treffer,,
-Dur,Aula,1,,,,,Ort neu in PMB,,
-Döbeln,Schützenhaus,1,,,,,kein Treffer,,
-Düsseldorf,Ibach-Saal,1,,,,,kein Treffer,,
-Eger,Großer Schützenhaussaal,1,,,,,kein Treffer,,
-Elbing,Festsaal des Realgymnasiums,1,,,,,kein Treffer,,
-Erfurt,Stadttheater,2,,,,,kein Treffer,,
-Essen,Saal des Städtischen Saalbaues,1,,,,,kein Treffer,,
-Esslingen,Kugel’scher Festsaal,1,,,,,kein Treffer,,
-Frankenstein (Schlesien),Konzerthaus Stadtpark,1,,,,,kein Treffer,,
-Frankfurt,Großer Saal des Saalbaus,1,407108,Großer Saal des Saalbaus,Veranstaltungsgebäude (K.VSB),sicher,Name in Stadt,407108 Großer Saal des Saalbaus [Veranstaltungsgebäude (K.VSB)] in Frankfurt am Main (1.00) | 407162 Kleiner Saal des Saalbaues [Veranstaltungssaal] in Frankfurt am Main (0.94),
-Frankfurt (Oder),Aula des Realgymnasiums,2,,,,,kein Treffer,,
-Frankfurt (Oder),Kaisersaal,1,,,,,kein Treffer,,
-Freiberg in Sachsen,Saal des Hôtels zum Schwarzen Ross,1,,,,,kein Treffer,,
-Freiburg,Kunst- und Festhalle,1,,,,,kein Treffer,,
-Freiburg,Museumssaal,1,,,,,kein Treffer,,
-Fürth,Hotel National,1,,,,,kein Treffer,,
-Gera,Konzertsaal des Reußischen Theaters,1,,,,,kein Treffer,,
-Gera,Musikalischer Verein für Gera,1,,,,,kein Treffer,,
-Glogau,Weisser Saal,2,,,,,kein Treffer,,
-Goslar,Kaisersaal,1,,,,,kein Treffer,,
-Goslar,Röttgers Kaisersaal,6,,,,,kein Treffer,,
-Goslar,in Röttgers Kaisersaale,2,,,,,kein Treffer,,
-Gotha,im Großen Saale des Schießhauses,1,,,,,kein Treffer,,
-Gotha,im Schiesshaus-Saale Liedertafel,1,,,,,kein Treffer,,
-Graz (A),Grosser Stefaniensaal,1,183437,Stefaniensaal,Veranstaltungsgebäude (K.VSB),sicher,Name in Stadt,183437 Stefaniensaal [Veranstaltungsgebäude (K.VSB)] in Graz (1.00),
-Greifswald,Großer Saal der Stadthalle,1,,,,,kein Treffer,,
-Greiz,Musik-Verein,1,,,,,kein Treffer,,
-Greiz,Tivoli,1,,,,,kein Treffer,,
-Greiz,im Saale des Tivoli,1,,,,,kein Treffer,,
-Guben,Grosser Schützenhaussaal,1,,,,,kein Treffer,,
-Görlitz,Evangelisches Vereinshaus,1,,,,,kein Treffer,,
-Görlitz,im „Evangelischen Vereinshause“,1,,,,,kein Treffer,,
-Göttingen,Konzertsaal Wiener Café Hapke,1,,,,,kein Treffer,,
-Göttingen,Stadtpark,5,,,,,kein Treffer,,
-Halberstadt,Saal des „Hôtel Weisser Adler“,1,,,,,kein Treffer,,
-Halberstadt,im Saale des Hotel „Prinz Eugen“,1,,,,,kein Treffer,,
-Halberstadt,im Saale des „Hôtel Weisser Adler“,1,,,,,kein Treffer,,
-Halle,Thalia-Säle,1,,,,,kein Treffer,,
-Halle,Thaliasäle,1,,,,,kein Treffer,,
-Hamborn (am Rhein),Kasino Bruckhausen,1,,,,,kein Treffer,,
-Hamburg,Concerthaus – Conventgarden,1,,,,,kein Treffer,,
-Hamburg,Großer Saal des Patriotischen Gebäudes,1,,,,,kein Treffer,,
-Hamburg,Hamburger Hof,1,,,,,kein Treffer,,
-Hamburg,"Musikhalle, Kleiner Saal",1,,,,,kein Treffer,,
-Hamburg,"Musikhalle, großer Saal",1,,,,,kein Treffer,,
-Hameln,im Saale Monopol,1,,,,,kein Treffer,,
-Hannover,Aula,2,,,,,kein Treffer,,
-Hannover,Aula am Georgsplatz,5,,,,,kein Treffer,,
-Hannover,Beethovensaal Stadthalle,1,,,,,kein Treffer,,
-Hannover,"Stadthalle, Beethovensaal",1,,,,,kein Treffer,,
-Heidelberg,Großer Saal der „Harmonie“,2,,,,,kein Treffer,,
-Heidelberg,Neues Kollegienhaus (Aula),1,,,,,kein Treffer,,
-Heidelberg,Städtischer Konzertsaal,1,,,,,kein Treffer,,
-Heidelberg,Universitäts-Saal,1,,,,,kein Treffer,,
-Heidelberg,im Großen Saale der Stadthalle,1,,,,,kein Treffer,,
-Heidelberg,im Großen Saale des Neuen Kollegienhauses,2,,,,,kein Treffer,,
-Hildesheim,Konzertsaal der Union,1,,,,,kein Treffer,,
-Hildesheim,„Union“,3,,,,,kein Treffer,,
-Hirschberg,Kunst- und Vereinshaus,1,,,,,kein Treffer,,
-Hirschberg in Schlesien,Kunst- und Vereinshaus,1,,,,,kein Treffer,,
-Iserlohn,Saal der Harmonie,1,,,,,kein Treffer,,
-Jena,grosser Saal des Volkshauses der Carl Zeiss-Stiftung,1,,,,,kein Treffer,,
-Johannisbad,Kolonnade,1,,,,,kein Treffer,,
-Karlsbad,Kurhaus,1,,,,,kein Treffer,,
-Kattowitz,Reichshalle,1,,,,,kein Treffer,,
-Kiel,Saal im Haus der Landwirte,1,,,,,kein Treffer,,
-Kiel,Wriedts Etablissement,1,,,,,kein Treffer,,
-Kiel,im Saal des Gewerkschaftshauses,1,,,,,kein Treffer,,
-Komotau,im Grossen Saale der städt. Parksäle,1,,,,,kein Treffer,,
-Konstanz,Inselsaal,1,,,,,kein Treffer,,
-Krakau,Sala Starego Teatru,1,,,,,kein Treffer,,
-Krakau,Sala „Soko a“,1,,,,,kein Treffer,,
-Krefeld,Saal der Königsburg,1,,,,,kein Treffer,,
-Kreuzburg,Aula des Staats-Gymnasiums,1,,,,,kein Treffer,,
-Kristiania,Universitäts-Aula,2,,,,,kein Treffer,,
-Kulmbach,im städtischen Vereinshaussaale,1,,,,,kein Treffer,,
-Köln,[Gürzenich],1,405813,Gürzenich-Saal,Konzertsaal (K.KNZ),sicher,Name in Stadt,405813 Gürzenich-Saal [Konzertsaal (K.KNZ)] in Köln (1.00),
-Königsberg,Gebauhr-Saal der Stadthalle,1,,,,,kein Treffer,,
-Königsberg,Stadthalle Gebauhr-Saal,1,,,,,kein Treffer,,
-Königsberg,Stadthalle Gebauhrsaal,1,,,,,kein Treffer,,
-Königsberg,"Stadthalle, großer Saal",1,,,,,kein Treffer,,
-Königsberg,im Großen Saale der Stadthalle,1,,,,,kein Treffer,,
-Königsberg,im Saale der Börse,1,,,,,kein Treffer,,
-Köslin,Lüdtkescher Konzertsaal,1,,,,,kein Treffer,,
-Landeshut,im Saale zu den „Drei Bergen“,1,,,,,kein Treffer,,
-Landeshut in Schlesien,Hotel „Zum Raben“,1,,,,,kein Treffer,,
-Landshut (Bayern),Martinsturnhalle,1,,,,,kein Treffer,,
-Langenbielau,im Saale des Gasthofs zum „Preußischen Hof“,1,,,,,kein Treffer,,
-Leipzig,Alberthalle,1,,,,,kein Treffer,,
-Leipzig,Auguste Schmidt-Saal,1,,,,,kein Treffer,,
-Leipzig,Gewandhaus,1,405786,Leipziger Gewandhaus,Konzerthaus,sicher,Name in Stadt,405786 Leipziger Gewandhaus [Konzerthaus] in Leipzig (1.00),
-Leipzig,Großer Festsaal des Zentraltheaters,1,,,,,kein Treffer,,
-Leipzig,Kaufhaus-Saal,1,,,,,kein Treffer,,
-Leipzig,Saal Blüthner (Weststraße 29),1,,,,,kein Treffer,,
-Leipzig,Saal des Gewandhauses,3,405786,Leipziger Gewandhaus,Konzerthaus,sicher,Name in Stadt,405786 Leipziger Gewandhaus [Konzerthaus] in Leipzig (0.90),
-Leipzig,Städtisches Kaufhaus,11,,,,,kein Treffer,,
-Leipzig,im Saale des Alten Gewandhauses,1,405786,Leipziger Gewandhaus,Konzerthaus,wahrscheinlich,Name in Stadt,405786 Leipziger Gewandhaus [Konzerthaus] in Leipzig (0.80),
-Leitmeritz,Turnhalle,2,,,,,kein Treffer,,
-Lemberg,W Sali Tow. Muzycznego Ul. Chorazczyzna,1,,,,,kein Treffer,,
-Lichterfelde,Aula des Realgymnasiums,1,,,,,kein Treffer,,
-Liebau,Saal des Gasthofs „Zum Schwarzen Adler“,2,,,,,kein Treffer,,
-Liegnitz,Schiesshaussaal,1,,,,,kein Treffer,,
-Liegnitz (Schlesien),Schiesshaus,1,,,,,kein Treffer,,
-Limbach,Hôtel Mannheim,1,,,,,kein Treffer,,
-Liège,Salle du Conservatoire,1,,,,,kein Treffer,,
-Lodz,Sala Filharmoniczna,1,,,,,kein Treffer,,
-Lodz,Sala Filharmonji,2,,,,,kein Treffer,,
-Lodz,Sala Koncertowa,2,,,,,kein Treffer,,
-Luzern,Union-Saale,1,407218,Saal des Hotel Union,Veranstaltungssaal,wahrscheinlich,Name in Stadt,407218 Saal des Hotel Union [Veranstaltungssaal] in Luzern (0.85),
-Lyck,Luisentheater,1,,,,,kein Treffer,,
-Lyck,im Saale des Gemeindehauses,1,,,,,kein Treffer,,
-Lübeck,Marmorsaal,1,,,,,kein Treffer,,
-Lübeck,Stadttheater,1,778,Stadttheater [Lübeck],Theater (K.THE),sicher,Name in Stadt,778 Stadttheater [Lübeck] [Theater (K.THE)] in Lübeck (1.00),
-Magdeburg,Fürstenhof,1,,,,,kein Treffer,,
-Magdeburg,Grotrian Steinweg Saal der Stadtmission,1,,,,,kein Treffer,,
-Magdeburg,Harmonie,1,407042,Harmoniesaal,Veranstaltungsgebäude (K.VSB),sicher,Name in Stadt,407042 Harmoniesaal [Veranstaltungsgebäude (K.VSB)] in Magdeburg (1.00),
-Magdeburg,Kaufmännischer Verein,1,,,,,kein Treffer,,
-Magdeburg,Saal des „Fürstenhof “,1,,,,,kein Treffer,,
-Magdeburg,im Logenhause Ferdinand z. Gl.,2,,,,,kein Treffer,,
-Magdeburg,„Krystallpalast“,1,,,,,kein Treffer,,
-Malchin,Concert-Verein Malchin,1,,,,,kein Treffer,,
-Mannheim,Grossherzogliches Hoftheater,1,,,,,kein Treffer,,
-Mannheim,Harmonie,1,,,,,kein Treffer,,
-Mannheim,Musensaal Rosengarten,2,,,,,kein Treffer,,
-Mannheim,im Concertsaale des Gr. Hoftheaters,1,,,,,kein Treffer,,
-Marburg,im Museumssaale,1,,,,,kein Treffer,,
-Montevideo,Teatro Solis,3,,,,,kein Treffer,,
-Moskau,Großer Saal,1,,,,,zu allgemein,,
-Mährisch-Ostrau,Hotel National,1,,,,,kein Treffer,,
-Müllheim,Hotel Römerbad,1,,,,,kein Treffer,,
-München,Bayerischer Hof,2,,,,,kein Treffer,,
-München,Bayrischer Hof,1,,,,,kein Treffer,,
-München,Festsaal Hotel Bayerischer Hof,2,,,,,kein Treffer,,
-München,Odeon,5,405830,Odeon [München],Konzertsaal (K.KNZ),sicher,Name in Stadt,405830 Odeon [München] [Konzertsaal (K.KNZ)] in München (1.00) | 255084 Odeon-Casino [Vergnügungseinrichtung] in München (0.85),
-München,Tonhalle,1,,,,,kein Treffer,,
-München,Vier Jahreszeiten,2,485,Hotel Vier Jahreszeiten,Hotel (K.HTL),sicher,Name in Stadt,485 Hotel Vier Jahreszeiten [Hotel (K.HTL)] in München (0.90),
-Münster,Aula des Realgymnasiums,1,,,,,kein Treffer,,
-Münster,Stadthalle,1,,,,,kein Treffer,,
-Naumburg,im Rathhaus-Saale,1,,,,,kein Treffer,,
-Neubrandenburg,Concert-Hause,1,,,,,kein Treffer,,
-New Haven,33 Wall Street,1,,,,,kein Treffer,,
-New Haven,Osborn Hall (Yale University series),1,,,,,kein Treffer,,
-New York,Academy of Music,2,407102,Academy of Music,Veranstaltungsgebäude (K.VSB),sicher,Name in Stadt,407102 Academy of Music [Veranstaltungsgebäude (K.VSB)] in New York City (1.00),
-New York,Chickering Hall,1,,,,,kein Treffer,,
-New York,Metropolitan Opera House,1,,,,,kein Treffer,,
-New York,Steinway Hall,17,,,,,kein Treffer,,
-Nitra,Koncertná sála upného domu,1,,,,,kein Treffer,,
-Nitra,upn Dom,1,,,,,kein Treffer,,
-Nixdorf,Konzert-Saal,1,,,,,Ort neu in PMB,,
-Nixdorf,Konzertsaal Kino Nixdorf-Mitte,1,,,,,Ort neu in PMB,,
-Nordhausen,Stadt-Theater,1,,,,,kein Treffer,,
-Nürnberg,Katharinenbau,1,,,,,kein Treffer,,
-Nürnberg,Kulturverein,1,,,,,kein Treffer,,
-Nürnberg,Museum,1,,,,,kein Treffer,,
-Oberleutensdorf,im Großen Saale des Vereinshauses,1,,,,,kein Treffer,,
-Olmütz,Redoutensaal,1,,,,,kein Treffer,,
-Olmütz,Städt. Redoutensaal,1,,,,,kein Treffer,,
-Orange,"at the home of Henry B. Auchincloss, Llewellyn Park",1,,,,,kein Treffer,,
-Pforzheim,Saalbau,1,,,,,kein Treffer,,
-Pforzheim,Städtischer Saalbau,1,,,,,kein Treffer,,
-Philadelphia,Academy of Music,1,,,,,kein Treffer,,
-Philadelphia,Musical Fund Hall,1,,,,,kein Treffer,,
-Pilsen,Großer Waldek-Saal,1,,,,,kein Treffer,,
-Pilsen,Großer Waldeksaal,1,,,,,kein Treffer,,
-Pilsen,Velk Valdek v sál,1,,,,,kein Treffer,,
-Pilsen,„Peklo“,1,,,,,kein Treffer,,
-Porto,Gil Vincente Saal,2,,,,,kein Treffer,,
-Posen,im Grossen Apollosaale,1,,,,,kein Treffer,,
-Potsdam,Grosser Sanssouci-Saal,1,49592,Schloss Sanssouci,S.CSTL,sicher,Name in Stadt,49592 Schloss Sanssouci [S.CSTL] in Potsdam (1.00),
-Potsdam,Palast Barberini,2,,,,,kein Treffer,,
-Poughkeepsie,Vassar College,1,,,,,Ort neu in PMB,,
-"Poughkeepsie, NY",Vassar Brothers Institue,1,,,,,Ort neu in PMB,,
-"Poughkeepsie, NY","Vassar College, School of Music",2,,,,,Ort neu in PMB,,
-Prag,Deutsches Landestheater,1,27,Ständetheater,Theater (K.THE),sicher,Name in Stadt,27 Ständetheater [Theater (K.THE)] in Prag (1.00) | 407198 Königliches deutsches Landestheater [Veranstaltungsgebäude (K.VSB)] in Prag (0.85),
-Prag,Gemeindehaus Smetanasaal,6,,,,,kein Treffer,,
-Prag,"Gemeindehaus, Smetanasaal",2,,,,,kein Treffer,,
-Prag,Neues Deutsches Theater,1,91,Neues Deutsches Theater,Theater (K.THE),sicher,Name in Stadt,91 Neues Deutsches Theater [Theater (K.THE)] in Prag (1.00),
-Prag,Produktenbörse,3,,,,,kein Treffer,,
-Prag,Rudolfinum,5,,,,,kein Treffer,,
-Prag,Rudolphinum,5,,,,,kein Treffer,,
-Prag,Saal des „Hotel Zentral“,1,,,,,kein Treffer,,
-Prag,Smetanasaal,4,,,,,kein Treffer,,
-Prag,[Rudolphinum],1,,,,,kein Treffer,,
-Prag,„Bel Canto“,1,,,,,kein Treffer,,
-Providence,Amateur Dramatic Hall,1,,,,,kein Treffer,,
-Quedlinburg,Concert-Gesellschaft,1,,,,,kein Treffer,,
-Reichenberg,Turnhalle,1,,,,,kein Treffer,,
-Reichenberg,Volksgarten,1,183490,Lesní divadlo Lidové sady,Veranstaltungsgebäude (K.VSB),wahrscheinlich,Name in Stadt,183490 Lesní divadlo Lidové sady [Veranstaltungsgebäude (K.VSB)] in Liberec (0.85),
-Reichenberg,im Schützenhaussaale,1,,,,,kein Treffer,,
-Rom,Deutscher Künstler-Verein,1,,,,,kein Treffer,,
-Rom,"Sala del „Circolo Artistico Tedesco“, Palazzo Pacca (Piazza Campitelli)",1,,,,,kein Treffer,,
-Saaz,Schießhaussaal,1,,,,,kein Treffer,,
-Salzwedel,Civilkasino,1,,,,,kein Treffer,,
-San Francisco,Grand Opera House,3,,,,,kein Treffer,,
-San Francisco,Pioneer Hall,1,,,,,kein Treffer,,
-Schweinfurt,Saalbau,1,,,,,kein Treffer,,
-Schwerin,Mecklenburgisches Staatstheater,1,,,,,kein Treffer,,
-Sebnitz,Hotel Stadt Dresden,2,,,,,kein Treffer,,
-Spremberg,Gesellschaftshaus,1,,,,,Ort neu in PMB,,
-Stettin,Evang. Vereinshaus,1,,,,,kein Treffer,,
-Stettin,Evangelisches Vereinshaus,1,,,,,kein Treffer,,
-Stettin,Konzerthaus,4,,,,,kein Treffer,,
-Stettin,Turnhalle,1,,,,,kein Treffer,,
-Stettin,Verein junger Kaufleute,1,,,,,kein Treffer,,
-Stettin,Vereinshaus,1,,,,,kein Treffer,,
-Stettin,im Concerthause,1,,,,,kein Treffer,,
-Stolp,Schützenhause,1,,,,,kein Treffer,,
-Stralsund,Hotel Bismarck,1,,,,,kein Treffer,,
-Stralsund,Stadttheater,1,,,,,kein Treffer,,
-Stuttgart,Festsaal der Liederhalle,1,251766,Kultur- und Kongresszentrum Liederhalle,S.OPRA,sicher,Name in Stadt,251766 Kultur- und Kongresszentrum Liederhalle [S.OPRA] in Stuttgart (0.90),
-Stuttgart,Kleines Theater,1,,,,,kein Treffer,,
-Stuttgart,Konzertsaal Liederhalle,1,251766,Kultur- und Kongresszentrum Liederhalle,S.OPRA,wahrscheinlich,Name in Stadt,251766 Kultur- und Kongresszentrum Liederhalle [S.OPRA] in Stuttgart (0.80),
-Stuttgart,Konzertsaal der Liederhalle,1,251766,Kultur- und Kongresszentrum Liederhalle,S.OPRA,wahrscheinlich,Name in Stadt,251766 Kultur- und Kongresszentrum Liederhalle [S.OPRA] in Stuttgart (0.80),
-Stuttgart,Kunstgebäude,1,,,,,kein Treffer,,
-Stuttgart,Königsbausäle,1,,,,,kein Treffer,,
-Stuttgart,Liederhalle,1,251766,Kultur- und Kongresszentrum Liederhalle,S.OPRA,sicher,Name in Stadt,251766 Kultur- und Kongresszentrum Liederhalle [S.OPRA] in Stuttgart (1.00),
-Stuttgart,Württ. Hochschule für Musik,1,,,,,kein Treffer,,
-Teplitz,Kaiserbad,1,,,,,kein Treffer,,
-Teplitz-Schönau,Kaiserbad,6,,,,,kein Treffer,,
-Teplitz-Schönau,Kaiserbad-Veranda,1,,,,,kein Treffer,,
-Teplitz-Schönau,Lindenhof,1,183493,Lipový dvůr,Veranstaltungsgebäude (K.VSB),sicher,Name in Stadt,183493 Lipový dvůr [Veranstaltungsgebäude (K.VSB)] in Teplice (1.00),
-Teplitz-Schönau,Monopol-Theater,1,,,,,kein Treffer,,
-Teplitz-Schönau,Städt. Kurhaus,1,,,,,kein Treffer,,
-Teplitz-Schönau,Teplitzer Stadttheater,1,,,,,kein Treffer,,
-Trautenau,Deutsche Turnhalle,1,,,,,kein Treffer,,
-Trautenau,Schiesshaussaal,1,,,,,kein Treffer,,
-Trautenau,„Deutscher Verein“,1,,,,,kein Treffer,,
-Troppau,„Drei Hahnen“-Saal,1,,,,,kein Treffer,,
-Ulm,Saalbau,1,,,,,kein Treffer,,
-Warmbrunn,Galerie Warmbrunn,1,,,,,kein Treffer,,
-Warschau,Filharmonja,2,,,,,kein Treffer,,
-Warschau,Philharmonie,2,,,,,kein Treffer,,
-Warschau,Warszawskie Towarzystwo Muzyczne [Warschauer Musikgesellschaft],1,,,,,kein Treffer,,
-Weimar,Armbrust-Schützen-Gesellschaft,1,,,,,kein Treffer,,
-Weimar,Deutsches Nationaltheater,1,,,,,kein Treffer,,
-Weimar,Erholung,2,,,,,kein Treffer,,
-Weimar,Erholungs-Gesellschaft,1,,,,,kein Treffer,,
-Weimar,Erholungssaal,3,,,,,kein Treffer,,
-Weimar,Großer Erholungssaal,2,,,,,kein Treffer,,
-Weimar,Großherzogl. Hof-Theater,2,,,,,kein Treffer,,
-Weimar,Großherzogl. Hoftheater,1,,,,,kein Treffer,,
-Weimar,Großherzogliche Musikschule,1,,,,,kein Treffer,,
-Weimar,Saal der Großherzoglichen Musikschule Nr. 2,1,,,,,kein Treffer,,
-Weimar,Schloss[?],1,,,,,kein Treffer,,
-Weimar,[im Erholungssaale],1,,,,,kein Treffer,,
-Weimar,im Erholungssaale,1,,,,,kein Treffer,,
-Weimar,im Großen Erholungssaale,1,,,,,kein Treffer,,
-Weimar,im Saale der Erholung,1,,,,,kein Treffer,,
-Weimar,im Saale der Orchesterschule,1,,,,,kein Treffer,,
-Weimar,im großen Stadthaussaale,1,,,,,kein Treffer,,
-Weimar,„Bei Graf Kessler“,2,,,,,kein Treffer,,
-Wien,Bösendorfer-Saal,8,4,Bösendorfer-Saal,Veranstaltungsgebäude (K.VSB),sicher,Name in Stadt,"4 Bösendorfer-Saal [Veranstaltungsgebäude (K.VSB)] in I., Innere Stadt (1.00) | 405788 Salon Bösendorfer [Konzertsaal (K.KNZ)] in Herrengasse (0.85)",
-Wien,Bösendorfer-Saal [,2,4,Bösendorfer-Saal,Veranstaltungsgebäude (K.VSB),sicher,Name in Stadt,"4 Bösendorfer-Saal [Veranstaltungsgebäude (K.VSB)] in I., Innere Stadt (1.00) | 405788 Salon Bösendorfer [Konzertsaal (K.KNZ)] in Herrengasse (0.85)",
-Wien,Ehrbar-Saal,1,92224,Ehrbar-Saal,Konzertsaal (K.KNZ),sicher,Name in Stadt,92224 Ehrbar-Saal [Konzertsaal (K.KNZ)] in Mühlgasse (1.00),
-Wien,Festsaal des Ingenieur- und Architektenvereins,1,168900,Österreichischer Ingenieur- und Architektenverein,Vereinslokal (K.VRN),wahrscheinlich,Name in Stadt,"168900 Österreichischer Ingenieur- und Architektenverein [Vereinslokal (K.VRN)] in I., Innere Stadt (0.80)",
-Wien,Festsaal des Niederösterreichischen Gewerbevereines,1,563,Saal des Niederösterreichischen Gewerbevereins,Bürogebäude (K.BUR),sicher,Name in Stadt,"563 Saal des Niederösterreichischen Gewerbevereins [Bürogebäude (K.BUR)] in I., Innere Stadt (0.94)",
-Wien,Hotel Continental,1,446,Hotel Continental [Wien],Hotel (K.HTL),sicher,Name in Stadt,"446 Hotel Continental [Wien] [Hotel (K.HTL)] in II., Leopoldstadt (1.00)",
-Wien,Kleiner Musikvereins-Saal,2,289053,Kleiner Musikvereinssaal,Konzertsaal (K.KNZ),unsicher,Name in Stadt,"289053 Kleiner Musikvereinssaal [Konzertsaal (K.KNZ)] in I., Innere Stadt (1.00) | 405742 Großer Musikvereinssaal [Konzertsaal (K.KNZ)] in Musikverein (1.00) | 516 Musikverein [Konzerthaus] in I., Innere Stadt (0.90)",
-Wien,Klub der Österreichischen Eisenbahnbeamten,1,300200,Eisenbahnbeamtenclub,Veranstaltungsgebäude (K.VSB),wahrscheinlich,Name in Stadt,"300200 Eisenbahnbeamtenclub [Veranstaltungsgebäude (K.VSB)] in I., Innere Stadt (0.80)",
-Wiesbaden,"Städt. Kurhaus, im grossen Konzertsaale",1,,,,,kein Treffer,,
-Wilhelmshaven,im Saale der Gewerbeschule,1,,,,,kein Treffer,,
-Würzburg,Harmonie-Saal,6,,,,,kein Treffer,,
-Würzburg,Harmoniesaal,3,,,,,kein Treffer,,
-Würzburg,Harmoniesaal Steinway,1,,,,,kein Treffer,,
-Würzburg,Hutten-Saal,1,,,,,kein Treffer,,
-Würzburg,Schrannensaal,2,,,,,kein Treffer,,
-Würzburg,Städt. Schrannen-Saal,1,,,,,kein Treffer,,
-Zschopau,im k. Seminare,1,,,,,Ort neu in PMB,,
-Zwickau,im Saale des Gewandhauses,2,,,,,kein Treffer,,
-Zürich,Tonhalle Kleiner Saal,1,1134,Kongresshaus Zürich,Konzertsaal (K.KNZ),unsicher,Name in Stadt,1134 Kongresshaus Zürich [Konzertsaal (K.KNZ)] in Zürich (1.00) | 405792 Tonhalle Zürich [Konzerthaus] in Zürich (1.00),
-[Berlin],„Bei Wersche“,1,,,,,kein Treffer,,
-[Frankfurt],Kleiner Saal des Saalbaues,3,407162,Kleiner Saal des Saalbaues,Veranstaltungssaal,sicher,Name in Stadt,407162 Kleiner Saal des Saalbaues [Veranstaltungssaal] in Frankfurt am Main (1.00) | 407108 Großer Saal des Saalbaus [Veranstaltungsgebäude (K.VSB)] in Frankfurt am Main (0.94),
-[Hannover?],Aula,2,,,,,kein Treffer,,
-"[Hirschberg, Erzgebirge?]",Concerthause,1,,,,,Ort neu in PMB,,
-[Leipzig],Alberthalle des Kristallpalastes,1,,,,,kein Treffer,,
-[Leipzig],Alberthalle des Krystallpalastes,1,,,,,kein Treffer,,
-[Montreal],Queen’s Hall [Erschlossen. „The Mendelssohn Choir of Montreal“ (gegr. 1864) nutzte in den Jahren 1881–1890 die 1880 erbaute „Queen’s Hall“ für seine Konzerte],1,,,,,kein Treffer,,
-[Newark],74 Park Place,1,,,,,kein Treffer,,
-"[Poughkeepsie, NY]","Vassar College, School of Music",1,,,,,Ort neu in PMB,,
+ort,veranstaltungsort,anzahl,pmb,temp_id,pmb_name,pmb_typ,sicherheit,methode,kandidaten,manuell
+,Münchener Volkstheater,1,290367,,Münchener Volkstheater,,sicher,manuell,,ja
+Aachen,Städtisches Konzerhaus,1,624243,,Städtisches Konzerhaus,Konzertsaal (K.KNZ),sicher,importiert (ansorge_v_001),,ja
+Aachen,im Burtscheider Kurhause,1,624245,,Burtscheider Kurhause,Veranstaltungsgebäude (K.VSB),sicher,importiert (ansorge_v_002),,ja
+Allenstein,im Saale des Deutschen Hauses,1,624719,,Saale des Deutschen Hauses,Kirche (K.KRC),sicher,importiert (ansorge_v_239),,ja
+Altenburg,im Saale der Concordia,1,624247,,Saale der Concordia,Veranstaltungsgebäude (K.VSB),sicher,importiert (ansorge_v_003),,ja
+Anklam,Frenzelscher Saal Anklamer Konzert-Verein,1,624249,,Frenzelscher Saal Anklamer Konzert-Verein,Veranstaltungsgebäude (K.VSB),sicher,importiert (ansorge_v_004),,ja
+Annaberg[- Buchholz],Friedrichsaal,1,624251,,Friedrichsaal,Veranstaltungsgebäude (K.VSB),sicher,importiert (ansorge_v_005),,ja
+Arnau,im Saale „Zum schwarzen Ross“,1,624255,,Saale »Zum schwarzen Ross«,Veranstaltungsgebäude (K.VSB),sicher,importiert (ansorge_v_007),,ja
+Arnau (a. d. Elbe),Turnhalle,1,624253,,Turnhalle,Veranstaltungsgebäude (K.VSB),sicher,importiert (ansorge_v_006),,ja
+Augsburg,Börsensaal,3,624257,,Börsensaal,Veranstaltungsgebäude (K.VSB),sicher,importiert (ansorge_v_008),,ja
+Aussig,Stadttheater,1,624885,,Stadttheater,Schloss (K.SLS),sicher,importiert (ansorge_v_322),,ja
+Aussig,im Großen Saale der Aussiger Volksbücherei,1,624887,,Großen Saale der Aussiger Volksbücherei,Schloss (K.SLS),sicher,importiert (ansorge_v_323),,ja
+Aussig,im Großen Saale der Volksbücherei,1,624889,,Großen Saale der Volksbücherei,Schloss (K.SLS),sicher,importiert (ansorge_v_324),,ja
+Bad Kissingen,Regentenbau Großer Saal,1,624259,,Regentenbau Großer Saal,Veranstaltungsgebäude (K.VSB),sicher,importiert (ansorge_v_009),,ja
+Bad Kreuznach,Kur-Saal,1,624261,,Kur-Saal,Veranstaltungsgebäude (K.VSB),sicher,importiert (ansorge_v_010),,ja
+Belgard [Pommern],Falks Gesellschafts-haus,1,624263,,Falks Gesellschafts-haus,Veranstaltungsgebäude (K.VSB),sicher,importiert (ansorge_v_011),,ja
+Bergen,Koncert-Palaeet,1,624267,,Koncert-Palaeet,Veranstaltungsgebäude (K.VSB),sicher,importiert (ansorge_v_013),,ja
+Bergen,Museets store Sal,2,624265,,Museets store Sal,Veranstaltungsgebäude (K.VSB),sicher,importiert (ansorge_v_012),,ja
+Berlin,Admiralpalast [sic],1,186059,,Admiralspalast,Veranstaltungsgebäude (K.VSB),sicher,Name in Stadt,186059 Admiralspalast [Veranstaltungsgebäude (K.VSB)] in Berlin (0.96),
+Berlin,Architektenhaus Wilhelmstr. 92/93,1,624277,,Architektenhaus Wilhelmstr. 92/93,Theater (K.THE),sicher,importiert (ansorge_v_018),,ja
+Berlin,"Architektenhaus, Wilhelmstr. 92–93",1,624277,,Architektenhaus Wilhelmstr. 92/93,Theater (K.THE),sicher,importiert (ansorge_v_018),,ja
+Berlin,Aula des Realgymnasiums (Drakelstr.),1,624279,,Aula des Realgymnasiums (Drakelstr.),Schule (K.SCH),sicher,importiert (ansorge_v_019),,ja
+Berlin,Bachsaal,1,624281,,Bachsaal,Schule (K.SCH),sicher,importiert (ansorge_v_020),,ja
+Berlin,Bechstein-Saal,2,92160,,Bechsteinsaal,Veranstaltungsgebäude (K.VSB),unsicher,Name in Stadt,92160 Bechsteinsaal [Veranstaltungsgebäude (K.VSB)] in Berlin (1.00) | 407136 Bechstein-Saal [Veranstaltungsgebäude (K.VSB)] in Berlin (1.00),
+Berlin,Bechsteinsaal,4,92160,,Bechsteinsaal,Veranstaltungsgebäude (K.VSB),unsicher,Name in Stadt,92160 Bechsteinsaal [Veranstaltungsgebäude (K.VSB)] in Berlin (1.00) | 407136 Bechstein-Saal [Veranstaltungsgebäude (K.VSB)] in Berlin (1.00),
+Berlin,Beethoven Saal,1,624269,,Beethovensaal,Veranstaltungsgebäude (K.VSB),sicher,importiert (ansorge_v_014),,ja
+Berlin,Beethoven-Saal,2,624269,,Beethovensaal,Veranstaltungsgebäude (K.VSB),sicher,importiert (ansorge_v_014),,ja
+Berlin,Beethovensaal,37,624269,,Beethovensaal,Veranstaltungsgebäude (K.VSB),sicher,importiert (ansorge_v_014),,ja
+Berlin,Beethovensaal Köthener Str. 32,1,624271,,Beethovensaal Köthener Strasse 32,Veranstaltungsgebäude (K.VSB),sicher,importiert (ansorge_v_015),,ja
+Berlin,Beethovensaal Köthener Strasse 32,2,624271,,Beethovensaal Köthener Strasse 32,Veranstaltungsgebäude (K.VSB),sicher,importiert (ansorge_v_015),,ja
+Berlin,Blüthner-Saal,10,37725,,Blüthner-Saal,Veranstaltungsgebäude (K.VSB),sicher,Name in Stadt,37725 Blüthner-Saal [Veranstaltungsgebäude (K.VSB)] in Tiergarten (1.00),
+Berlin,Blüthner-Saal (Lützowstr. 76),1,37725,,Blüthner-Saal,Veranstaltungsgebäude (K.VSB),wahrscheinlich,Name in Stadt,37725 Blüthner-Saal [Veranstaltungsgebäude (K.VSB)] in Tiergarten (0.80),
+Berlin,Blüthnersaal,19,37725,,Blüthner-Saal,Veranstaltungsgebäude (K.VSB),sicher,Name in Stadt,37725 Blüthner-Saal [Veranstaltungsgebäude (K.VSB)] in Tiergarten (1.00),
+Berlin,Deutschlandsender,1,624283,,Deutschlandsender,Schule (K.SCH),sicher,importiert (ansorge_v_021),,ja
+Berlin,Freie Volksbühne,1,739,,Freie Volksbühne,Theater (K.THE),sicher,Name in Stadt,739 Freie Volksbühne [Theater (K.THE)] in Berlin (1.00) | 740 Neue Freie Volksbühne [Theater (K.THE)] in Berlin (0.90) | 185925 Volksbühne [Theater (K.THE)] in Berlin (0.80),
+Berlin,"Gr. Saal des Architektenhauses, Wilhelm-Str. 92",1,624273,,"Gr. Saal des Architektenhauses, Wilhelm-Str. 92",Veranstaltungsgebäude (K.VSB),sicher,importiert (ansorge_v_016),,ja
+Berlin,Grosser Saal des Architectenhauses (Wilhelmstr. 92/93),1,624285,,Grosser Saal des Architectenhauses (Wilhelmstr. 92/93),Schule (K.SCH),sicher,importiert (ansorge_v_022),,ja
+Berlin,"Grosser Saal des Architektenhauses, Wilhelmstr. 92/93",1,624273,,"Gr. Saal des Architektenhauses, Wilhelm-Str. 92",Veranstaltungsgebäude (K.VSB),sicher,importiert (ansorge_v_016),,ja
+Berlin,Großer Philharmoniesaal,1,146893,,Alte Philharmonie [Berlin],Konzertsaal (K.KNZ),sicher,Name in Stadt,146893 Alte Philharmonie [Berlin] [Konzertsaal (K.KNZ)] in Berlin (0.90),
+Berlin,Haus Ansorge,1,624287,,Haus Ansorge,Wohngebäude (K.WHS),sicher,importiert (ansorge_v_023),,ja
+Berlin,Klindworthscharwenka-Saal,3,92337,,Klindworth-Scharwenka-Saal,Veranstaltungsgebäude (K.VSB),sicher,Name in Stadt,92337 Klindworth-Scharwenka-Saal [Veranstaltungsgebäude (K.VSB)] in Berlin (1.00),
+Berlin,Konzertsaal der Hochschule für Musik,1,624289,,Konzertsaal der Hochschule für Musik,Wohngebäude (K.WHS),sicher,importiert (ansorge_v_024),,ja
+Berlin,Kroll’s Theater,3,624275,,Kroll’s Theater,Theater (K.THE),sicher,importiert (ansorge_v_017),,ja
+Berlin,"Künstlerhaus, Bellevuestr. 3",1,624291,,"Künstlerhaus, Bellevuestr. 3",Wohngebäude (K.WHS),sicher,importiert (ansorge_v_025),,ja
+Berlin,Lessing Museum,1,624293,,Lessing Museum,Wohngebäude (K.WHS),sicher,importiert (ansorge_v_026),,ja
+Berlin,Marmorsaal,1,624295,,Marmorsaal,Wohngebäude (K.WHS),sicher,importiert (ansorge_v_027),,ja
+Berlin,Meister Saal,1,624297,,Meister Saal,Wohngebäude (K.WHS),sicher,importiert (ansorge_v_028),,ja
+Berlin,Mozartsaal,1,185922,,Metropol-Theater,Theater (K.THE),sicher,Name in Stadt,185922 Metropol-Theater [Theater (K.THE)] in Berlin (1.00),
+Berlin,Mozartsaal am Nollendorfplatz,3,185922,,Metropol-Theater,Theater (K.THE),wahrscheinlich,Name in Stadt,185922 Metropol-Theater [Theater (K.THE)] in Berlin (0.80),
+Berlin,Neues Theater am Zoo „Landwehrkasino“,1,624299,,Neues Theater am Zoo »Landwehrkasino«,Wohngebäude (K.WHS),sicher,importiert (ansorge_v_029),,ja
+Berlin,Philharmonie,19,146893,,Alte Philharmonie [Berlin],Konzertsaal (K.KNZ),sicher,Name in Stadt,146893 Alte Philharmonie [Berlin] [Konzertsaal (K.KNZ)] in Berlin (0.90),
+Berlin,Philharmonie Bernburgerstraße 22/23a,1,624301,,Philharmonie Bernburgerstraße 22/23a,Wohngebäude (K.WHS),sicher,importiert (ansorge_v_030),,ja
+Berlin,"Reichspräsidentenpalais, Wilhelmstr. 73",1,624303,,"Reichspräsidentenpalais, Wilhelmstr. 73",Wohngebäude (K.WHS),sicher,importiert (ansorge_v_031),,ja
+Berlin,Reichssender,1,624305,,Reichssender,Wohngebäude (K.WHS),sicher,importiert (ansorge_v_032),,ja
+Berlin,Roswitha-Saal des dt. Lyzeums,1,624307,,Roswitha-Saal des dt. Lyzeums,Wohngebäude (K.WHS),sicher,importiert (ansorge_v_033),,ja
+Berlin,Saal Bechstein,1,92160,,Bechsteinsaal,Veranstaltungsgebäude (K.VSB),unsicher,Name in Stadt,92160 Bechsteinsaal [Veranstaltungsgebäude (K.VSB)] in Berlin (1.00) | 407136 Bechstein-Saal [Veranstaltungsgebäude (K.VSB)] in Berlin (1.00),
+Berlin,Saal der Königl. Hochschule Potsdamerstr. 120,1,624309,,Saal der Königl. Hochschule Potsdamerstr. 120,Wohngebäude (K.WHS),sicher,importiert (ansorge_v_034),,ja
+Berlin,Saal der Sing-Akademie,4,405839,,Saal der Berliner Singakademie,Konzertsaal (K.KNZ),sicher,Name in Stadt,405839 Saal der Berliner Singakademie [Konzertsaal (K.KNZ)] in Berlin (1.00),
+Berlin,Saal der Singakademie,11,405839,,Saal der Berliner Singakademie,Konzertsaal (K.KNZ),sicher,Name in Stadt,405839 Saal der Berliner Singakademie [Konzertsaal (K.KNZ)] in Berlin (1.00),
+Berlin,Saal des Hôtel de Rome (Unter den Linden 39),1,215,,Hotel de Rome,Hotel (K.HTL),wahrscheinlich,Name in Stadt,215 Hotel de Rome [Hotel (K.HTL)] in Berlin (0.80),
+Berlin,Sing-Akademie,3,405839,,Saal der Berliner Singakademie,Konzertsaal (K.KNZ),sicher,Name in Stadt,405839 Saal der Berliner Singakademie [Konzertsaal (K.KNZ)] in Berlin (1.00),
+Berlin,Sing-Akademie am Kastanienwäldchen,1,624311,,Sing-Akademie am Kastanienwäldchen,Wohngebäude (K.WHS),sicher,importiert (ansorge_v_035),,ja
+Berlin,Singakademie,10,405839,,Saal der Berliner Singakademie,Konzertsaal (K.KNZ),sicher,Name in Stadt,405839 Saal der Berliner Singakademie [Konzertsaal (K.KNZ)] in Berlin (1.00),
+Berlin,Singakademie (Am Festungsgraben 2),1,405839,,Saal der Berliner Singakademie,Konzertsaal (K.KNZ),wahrscheinlich,Name in Stadt,405839 Saal der Berliner Singakademie [Konzertsaal (K.KNZ)] in Berlin (0.80),
+Berlin,Theater am Nollendorfplatz,1,185922,,Metropol-Theater,Theater (K.THE),sicher,Name in Stadt,185922 Metropol-Theater [Theater (K.THE)] in Berlin (1.00),
+Berlin,Tiergartenstr. 10 Hauskonzert bei Commerzienrat Mamroth,1,624313,,Tiergartenstr. 10 Hauskonzert bei Commerzienrat Mamroth,Wohngebäude (K.WHS),sicher,importiert (ansorge_v_036),,ja
+Berlin,Volksbühne / Theater am Bülowplatz,1,185925,,Volksbühne,Theater (K.THE),wahrscheinlich,Name in Stadt,185925 Volksbühne [Theater (K.THE)] in Berlin (0.80),
+Berlin,bei Albert Wersche,1,624315,,bei Albert Wersche,Wohngebäude (K.WHS),sicher,importiert (ansorge_v_037),,ja
+Berlin,bei „Staatssekretair von Burkard“,1,624317,,bei »Staatssekretair von Burkard«,Wohngebäude (K.WHS),sicher,importiert (ansorge_v_038),,ja
+Berlin,im Blüthner-Saale,1,37725,,Blüthner-Saal,Veranstaltungsgebäude (K.VSB),sicher,Name in Stadt,37725 Blüthner-Saal [Veranstaltungsgebäude (K.VSB)] in Tiergarten (1.00),
+Berlin,im Großen Saale der „Neuen Welt“,1,624319,,Großen Saale der »Neuen Welt«,Wohngebäude (K.WHS),sicher,importiert (ansorge_v_039),,ja
+Berlin,"im Großen Saale des Architektenhau- ses, Wilhelmstr. 92–93",1,624273,,"Gr. Saal des Architektenhauses, Wilhelm-Str. 92",Veranstaltungsgebäude (K.VSB),sicher,importiert (ansorge_v_016),,ja
+Berlin,im Saale der Singakademie,2,405839,,Saal der Berliner Singakademie,Konzertsaal (K.KNZ),sicher,Name in Stadt,405839 Saal der Berliner Singakademie [Konzertsaal (K.KNZ)] in Berlin (1.00),
+Berlin,"im Saale des „Türkischen Zelt“, Berliner Strasse 53",1,624321,,"Saale des »Türkischen Zelt«, Berliner Strasse 53",Wohngebäude (K.WHS),sicher,importiert (ansorge_v_040),,ja
+Berlin Blankenburg,Fürstenhof-Saal,1,624325,,Fürstenhof-Saal,Wohngebäude (K.WHS),sicher,importiert (ansorge_v_042),,ja
+Berlin Pankow,Aula des Lyzeums (Görschstrasse),1,624329,,Aula des Lyzeums (Görschstrasse),Wohngebäude (K.WHS),sicher,importiert (ansorge_v_044),,ja
+Berlin Westend,Nussbaumallee 27,3,624327,,Nussbaumallee 27,Wohngebäude (K.WHS),sicher,importiert (ansorge_v_043),,ja
+Berlin-Westend,Saal Restaurant Moritz,1,624331,,Saal Restaurant Moritz,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_045),,ja
+Beuthen,Großer Konzerthaussaal,1,624383,,Großer Konzerthaussaal,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_071),,ja
+Bielefeld,Eintracht,1,624335,,Eintracht,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_047),,ja
+Bielefeld,Großer Saal der „Eintracht“,1,624335,,Eintracht,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_047),,ja
+Bielitz,im Großen Schießhaussaale,1,624337,,Großen Schießhaussaale,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_048),,ja
+Blankenburg,im Fürstenhof-Saale,1,624339,,Fürstenhof-Saal,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_049),,ja
+Blankenburg/Harz,Fürstenhof-Saal,1,624339,,Fürstenhof-Saal,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_049),,ja
+Boston,Steinert Hall,2,624341,,Steinert Hall,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_050),,ja
+Boston,Tremont Theatre,1,624343,,Tremont Theatre,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_051),,ja
+Brandenburg a. d. H.,Philharmonischer Verein,1,624345,,Philharmonischer Verein,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_052),,ja
+Bratislava,Regierungsgebäude,1,624347,,Regierungsgebäude,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_053),,ja
+Braunschweig,Saal des Hôtel d’Angleterre,1,624349,,Saal des Hôtel d’Angleterre,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_054),,ja
+Braunschweig,Saal „Englischer Hof“,1,624351,,Saal »Englischer Hof«,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_055),,ja
+Bremen,Kleiner Saale der UNION,1,624353,,Großen Saale der »Union«,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_056),,ja
+Bremen,im Grossen Saale des Künstler-Vereins,1,624355,,Grossen Saale des Künstler-Vereins,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_057),,ja
+Bremen,im Großen Saale der „Union“,2,624353,,Großen Saale der »Union«,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_056),,ja
+Bremen,"im Großen Saale des MU-SEUM, am Domshof",1,624357,,"Großen Saale des MU-SEUM, am Domshof",Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_058),,ja
+Breslau,Börsensaal,3,624359,,Börsensaal,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_059),,ja
+Breslau,Großer Konzerthaussaal,2,624361,,Großer Konzerthaussaal,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_060),,ja
+Breslau,Großer Saal der Neuen Börse,1,624367,,Großer Saal der Neuen Börse,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_063),,ja
+Breslau,Kammermusiksaal,2,624363,,Kammermusiksaal,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_061),,ja
+Breslau,"Konzerthaus, Kammermusiksaal",1,624369,,"Konzerthaus, Kammermusiksaal",Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_064),,ja
+Breslau,Mozartsaal,2,624365,,Mozartsaal,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_062),,ja
+Bromberg,im Saale des Civil-Casinos,1,624381,,Saale des Civil-Casinos,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_070),,ja
+Brooklyn,Academy of Music,1,624375,,Academy of Music,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_067),,ja
+Brooklyn,Behr Bros. Hall at 81 Fifth Avenue,3,624371,,Behr Bros. Hall at 81 Fifth Avenue,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_065),,ja
+Brooklyn,Historical Hall,2,624373,,Historical Hall,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_066),,ja
+Brüx,Schulturnhalle,2,624667,,Schulturnhalle,Rathaus (K.RTH),sicher,importiert (ansorge_v_213),,ja
+Budapest,Royal Terem,1,624377,,Royal Terem,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_068),,ja
+Buenos-Aires,Prince George’s Hall,7,624379,,Prince George’s Hall,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_069),,ja
+Böhmisch-Trübau,D lnick d m,1,624891,,D lnick d m,Schloss (K.SLS),sicher,importiert (ansorge_v_325),,ja
+Cassel,Großer Stadtparksaal,1,624563,,Großer Stadtparksaal,Rathaus (K.RTH),sicher,importiert (ansorge_v_161),,ja
+Cassel,Hanusch-Saal,1,624565,,Hanusch-Saal,Rathaus (K.RTH),sicher,importiert (ansorge_v_162),,ja
+Cassel,Königliches Theater,1,624567,,Königliches Theater,Rathaus (K.RTH),sicher,importiert (ansorge_v_163),,ja
+Cassel,im Königlichen Schauspiele,2,624561,,Königlichen Schauspiele,Rathaus (K.RTH),sicher,importiert (ansorge_v_160),,ja
+Charlottenburg,Deutsches Opernhaus,1,624385,,Deutsches Opernhaus,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_072),,ja
+Chemnitz,im Großen Saale der Kasino-Gesellschaft,1,624389,,Großen Saale der Kasino-Gesellschaft,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_074),,ja
+Chemnitz,im Saale der Gesellschaft „Eintracht“,1,624391,,Saale der Gesellschaft »Eintracht«,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_075),,ja
+Chemnitz,"im Saale der „Eintracht“, Aue",1,624393,,"Saale der »Eintracht«, Aue",Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_076),,ja
+Chicago,Central Music-Hall,2,624395,,Central Music-Hall,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_077),,ja
+Chicago,Fine Arts Theatre,1,624397,,Fine Arts Theatre,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_078),,ja
+Coblenz,Städtische Festhalle,1,624579,,Städtische Festhalle,Rathaus (K.RTH),sicher,importiert (ansorge_v_169),,ja
+Coburg,Landestheater,1,624403,,Landestheater,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_081),,ja
+Coburg,im Saale des Gesellschaftshauses,1,624405,,Saale des Gesellschaftshauses,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_082),,ja
+Cottbus,Gesellschaftshaus von Döring,1,624407,,Gesellschaftshaus von Döring,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_083),,ja
+Cottbus,Stadttheater,1,624409,,Stadttheater,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_084),,ja
+Cöthen,im Saale des Prinzen von Preussen,1,624593,,Saale des Prinzen von Preussen,Rathaus (K.RTH),sicher,importiert (ansorge_v_176),,ja
+Danzig,Friedrich-Wilhelm-Schützenhaus,1,624411,,Friedrich-Wilhelm-Schützenhaus,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_085),,ja
+Danzig,Loge Einigkeit,1,624413,,Loge Einigkeit,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_086),,ja
+Danzig,[Deumasaal im Deumahaus],1,624415,,[Deumasaal im Deumahaus],Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_087),,ja
+Dessau,Friedrich-Theater,2,624417,,Friedrich-Theater,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_088),,ja
+Dessau,Herzogliches Hoftheater,1,624419,,Herzogliches Hoftheater,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_089),,ja
+Dessau,Kristallpalast,1,624421,,Kristallpalast,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_090),,ja
+Dortmund,Rathaus,1,624423,,Rathaus,Rathaus (K.RTH),sicher,importiert (ansorge_v_091),,ja
+Dortmund,im Saale der Kronenburg,1,624425,,Saale der Kronenburg,Rathaus (K.RTH),sicher,importiert (ansorge_v_092),,ja
+Dresden,Börsensaal,1,624429,,Börsensaal,Rathaus (K.RTH),sicher,importiert (ansorge_v_094),,ja
+Dresden,Harmonie-Gesellschaft,1,624431,,Harmonie-Gesellschaft,Rathaus (K.RTH),sicher,importiert (ansorge_v_095),,ja
+Dresden,Musenhaussaal,1,624433,,Musenhaussaal,Rathaus (K.RTH),sicher,importiert (ansorge_v_096),,ja
+Dresden,Musiksalon Bertrand Roth,2,624427,,Musiksalon Bertrand Roth,Rathaus (K.RTH),sicher,importiert (ansorge_v_093),,ja
+Dresden,Tonkünstlerverein,1,624435,,Tonkünstlerverein,Rathaus (K.RTH),sicher,importiert (ansorge_v_097),,ja
+Dresden,im Saale von Braun’s Hôtel (Musenhaus),1,624437,,Saale von Braun’s Hôtel (Musenhaus),Rathaus (K.RTH),sicher,importiert (ansorge_v_098),,ja
+Dresden,„In C. Bach’s Etablissement“,1,624439,,»In C. Bach’s Etablissement«,Rathaus (K.RTH),sicher,importiert (ansorge_v_099),,ja
+Dur,Aula,1,624441,,Aula,Rathaus (K.RTH),sicher,importiert (ansorge_v_100),,ja
+Döbeln,Schützenhaus,1,624443,,Schützenhaus,Rathaus (K.RTH),sicher,importiert (ansorge_v_101),,ja
+Düsseldorf,Ibach-Saal,1,624445,,Ibach-Saal,Rathaus (K.RTH),sicher,importiert (ansorge_v_102),,ja
+Eger,Großer Schützenhaussaal,1,624387,,Großer Schützenhaussaal,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_073),,ja
+Elbing,Festsaal des Realgymnasiums,1,624447,,Festsaal des Realgymnasiums,Rathaus (K.RTH),sicher,importiert (ansorge_v_103),,ja
+Erfurt,Stadttheater,2,624449,,Stadttheater,Rathaus (K.RTH),sicher,importiert (ansorge_v_104),,ja
+Essen,Saal des Städtischen Saalbaues,1,624451,,Saal des Städtischen Saalbaues,Rathaus (K.RTH),sicher,importiert (ansorge_v_105),,ja
+Esslingen,Kugel’scher Festsaal,1,624453,,Kugel’scher Festsaal,Rathaus (K.RTH),sicher,importiert (ansorge_v_106),,ja
+Frankenstein (Schlesien),Konzerthaus Stadtpark,1,624881,,Konzerthaus Stadtpark,Schloss (K.SLS),sicher,importiert (ansorge_v_320),,ja
+Frankfurt,Großer Saal des Saalbaus,1,407108,,Großer Saal des Saalbaus,Veranstaltungsgebäude (K.VSB),sicher,Name in Stadt,407108 Großer Saal des Saalbaus [Veranstaltungsgebäude (K.VSB)] in Frankfurt am Main (1.00) | 407162 Kleiner Saal des Saalbaues [Veranstaltungssaal] in Frankfurt am Main (0.94),
+Frankfurt (Oder),Aula des Realgymnasiums,2,624455,,Aula des Realgymnasiums,Rathaus (K.RTH),sicher,importiert (ansorge_v_107),,ja
+Frankfurt (Oder),Kaisersaal,1,624457,,Kaisersaal,Rathaus (K.RTH),sicher,importiert (ansorge_v_108),,ja
+Freiberg in Sachsen,Saal des Hôtels zum Schwarzen Ross,1,624459,,Saal des Hôtels zum Schwarzen Ross,Rathaus (K.RTH),sicher,importiert (ansorge_v_109),,ja
+Freiburg,Kunst- und Festhalle,1,624461,,Kunst- und Festhalle,Rathaus (K.RTH),sicher,importiert (ansorge_v_110),,ja
+Freiburg,Museumssaal,1,624463,,Museumssaal,Rathaus (K.RTH),sicher,importiert (ansorge_v_111),,ja
+Fürth,Hotel National,1,624465,,Hotel National,Rathaus (K.RTH),sicher,importiert (ansorge_v_112),,ja
+Gera,Konzertsaal des Reußischen Theaters,1,624467,,Konzertsaal des Reußischen Theaters,Rathaus (K.RTH),sicher,importiert (ansorge_v_113),,ja
+Gera,Musikalischer Verein für Gera,1,624469,,Musikalischer Verein für Gera,Rathaus (K.RTH),sicher,importiert (ansorge_v_114),,ja
+Glogau,Weisser Saal,2,624495,,Weisser Saal,Rathaus (K.RTH),sicher,importiert (ansorge_v_127),,ja
+Goslar,Kaisersaal,1,624473,,Kaisersaal,Rathaus (K.RTH),sicher,importiert (ansorge_v_116),,ja
+Goslar,Röttgers Kaisersaal,6,624471,,Röttgers Kaisersaal,Rathaus (K.RTH),sicher,importiert (ansorge_v_115),,ja
+Goslar,in Röttgers Kaisersaale,2,624471,,Röttgers Kaisersaal,Rathaus (K.RTH),sicher,importiert (ansorge_v_115),,ja
+Gotha,im Großen Saale des Schießhauses,1,624475,,Großen Saale des Schießhauses,Rathaus (K.RTH),sicher,importiert (ansorge_v_117),,ja
+Gotha,im Schiesshaus-Saale Liedertafel,1,624477,,Schiesshaus-Saale Liedertafel,Rathaus (K.RTH),sicher,importiert (ansorge_v_118),,ja
+Graz (A),Grosser Stefaniensaal,1,183437,,Stefaniensaal,Veranstaltungsgebäude (K.VSB),sicher,Name in Stadt,183437 Stefaniensaal [Veranstaltungsgebäude (K.VSB)] in Graz (1.00),
+Greifswald,Großer Saal der Stadthalle,1,624479,,Großer Saal der Stadthalle,Rathaus (K.RTH),sicher,importiert (ansorge_v_119),,ja
+Greiz,Musik-Verein,1,624483,,Musik-Verein,Rathaus (K.RTH),sicher,importiert (ansorge_v_121),,ja
+Greiz,Tivoli,1,624481,,Tivoli,Rathaus (K.RTH),sicher,importiert (ansorge_v_120),,ja
+Greiz,im Saale des Tivoli,1,624481,,Tivoli,Rathaus (K.RTH),sicher,importiert (ansorge_v_120),,ja
+Guben,Grosser Schützenhaussaal,1,624485,,Grosser Schützenhaussaal,Rathaus (K.RTH),sicher,importiert (ansorge_v_122),,ja
+Görlitz,Evangelisches Vereinshaus,1,624487,,Evangelisches Vereinshaus,Rathaus (K.RTH),sicher,importiert (ansorge_v_123),,ja
+Görlitz,im „Evangelischen Vereinshause“,1,624489,,»Evangelischen Vereinshause«,Rathaus (K.RTH),sicher,importiert (ansorge_v_124),,ja
+Göttingen,Konzertsaal Wiener Café Hapke,1,624493,,Konzertsaal Wiener Café Hapke,Rathaus (K.RTH),sicher,importiert (ansorge_v_126),,ja
+Göttingen,Stadtpark,5,624491,,Stadtpark,Rathaus (K.RTH),sicher,importiert (ansorge_v_125),,ja
+Halberstadt,Saal des „Hôtel Weisser Adler“,1,624497,,Saal des »Hôtel Weisser Adler«,Rathaus (K.RTH),sicher,importiert (ansorge_v_128),,ja
+Halberstadt,im Saale des Hotel „Prinz Eugen“,1,624499,,Saale des Hotel »Prinz Eugen«,Rathaus (K.RTH),sicher,importiert (ansorge_v_129),,ja
+Halberstadt,im Saale des „Hôtel Weisser Adler“,1,624497,,Saal des »Hôtel Weisser Adler«,Rathaus (K.RTH),sicher,importiert (ansorge_v_128),,ja
+Halle,Thalia-Säle,1,624501,,Thaliasäle,Rathaus (K.RTH),sicher,importiert (ansorge_v_130),,ja
+Halle,Thaliasäle,1,624501,,Thaliasäle,Rathaus (K.RTH),sicher,importiert (ansorge_v_130),,ja
+Hamborn (am Rhein),Kasino Bruckhausen,1,624503,,Kasino Bruckhausen,Rathaus (K.RTH),sicher,importiert (ansorge_v_131),,ja
+Hamburg,Concerthaus – Conventgarden,1,624507,,Concerthaus – Conventgarden,Rathaus (K.RTH),sicher,importiert (ansorge_v_133),,ja
+Hamburg,Großer Saal des Patriotischen Gebäudes,1,624509,,Großer Saal des Patriotischen Gebäudes,Rathaus (K.RTH),sicher,importiert (ansorge_v_134),,ja
+Hamburg,Hamburger Hof,1,624511,,Hamburger Hof,Rathaus (K.RTH),sicher,importiert (ansorge_v_135),,ja
+Hamburg,"Musikhalle, Kleiner Saal",1,624505,,"Musikhalle, großer Saal",Rathaus (K.RTH),sicher,importiert (ansorge_v_132),,ja
+Hamburg,"Musikhalle, großer Saal",1,624505,,"Musikhalle, großer Saal",Rathaus (K.RTH),sicher,importiert (ansorge_v_132),,ja
+Hameln,im Saale Monopol,1,624513,,Saale Monopol,Rathaus (K.RTH),sicher,importiert (ansorge_v_136),,ja
+Hannover,Aula,2,624517,,Aula,Rathaus (K.RTH),sicher,importiert (ansorge_v_138),,ja
+Hannover,Aula am Georgsplatz,5,624515,,Aula am Georgsplatz,Rathaus (K.RTH),sicher,importiert (ansorge_v_137),,ja
+Hannover,Beethovensaal Stadthalle,1,624519,,Beethovensaal Stadthalle,Rathaus (K.RTH),sicher,importiert (ansorge_v_139),,ja
+Hannover,"Stadthalle, Beethovensaal",1,624521,,"Stadthalle, Beethovensaal",Rathaus (K.RTH),sicher,importiert (ansorge_v_140),,ja
+Heidelberg,Großer Saal der „Harmonie“,2,624523,,Großer Saal der »Harmonie«,Rathaus (K.RTH),sicher,importiert (ansorge_v_141),,ja
+Heidelberg,Neues Kollegienhaus (Aula),1,624527,,Neues Kollegienhaus (Aula),Rathaus (K.RTH),sicher,importiert (ansorge_v_143),,ja
+Heidelberg,Städtischer Konzertsaal,1,624529,,Städtischer Konzertsaal,Rathaus (K.RTH),sicher,importiert (ansorge_v_144),,ja
+Heidelberg,Universitäts-Saal,1,624531,,Universitäts-Saal,Rathaus (K.RTH),sicher,importiert (ansorge_v_145),,ja
+Heidelberg,im Großen Saale der Stadthalle,1,624533,,Großen Saale der Stadthalle,Rathaus (K.RTH),sicher,importiert (ansorge_v_146),,ja
+Heidelberg,im Großen Saale des Neuen Kollegienhauses,2,624525,,Großen Saale des Neuen Kollegienhauses,Rathaus (K.RTH),sicher,importiert (ansorge_v_142),,ja
+Hildesheim,Konzertsaal der Union,1,624537,,Konzertsaal der Union,Rathaus (K.RTH),sicher,importiert (ansorge_v_148),,ja
+Hildesheim,„Union“,3,624535,,»Union«,Rathaus (K.RTH),sicher,importiert (ansorge_v_147),,ja
+Hirschberg,Kunst- und Vereinshaus,1,624543,,Kunst- und Vereinshaus,Rathaus (K.RTH),sicher,importiert (ansorge_v_151),,ja
+Hirschberg in Schlesien,Kunst- und Vereinshaus,1,624543,,Kunst- und Vereinshaus,Rathaus (K.RTH),sicher,importiert (ansorge_v_151),,ja
+Iserlohn,Saal der Harmonie,1,624539,,Saal der Harmonie,Rathaus (K.RTH),sicher,importiert (ansorge_v_149),,ja
+Jena,grosser Saal des Volkshauses der Carl Zeiss-Stiftung,1,624545,,grosser Saal des Volkshauses der Carl Zeiss-Stiftung,Rathaus (K.RTH),sicher,importiert (ansorge_v_152),,ja
+Johannisbad,Kolonnade,1,624541,,Kolonnade,Rathaus (K.RTH),sicher,importiert (ansorge_v_150),,ja
+Karlsbad,Kurhaus,1,624559,,Kurhaus,Rathaus (K.RTH),sicher,importiert (ansorge_v_159),,ja
+Kattowitz,Reichshalle,1,624569,,Reichshalle,Rathaus (K.RTH),sicher,importiert (ansorge_v_164),,ja
+Kiel,Saal im Haus der Landwirte,1,624571,,Saal im Haus der Landwirte,Rathaus (K.RTH),sicher,importiert (ansorge_v_165),,ja
+Kiel,Wriedts Etablissement,1,624573,,Wriedts Etablissement,Rathaus (K.RTH),sicher,importiert (ansorge_v_166),,ja
+Kiel,im Saal des Gewerkschaftshauses,1,624575,,Saal des Gewerkschaftshauses,Rathaus (K.RTH),sicher,importiert (ansorge_v_167),,ja
+Komotau,im Grossen Saale der städt. Parksäle,1,624399,,Grossen Saale der städt. Parksäle,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_079),,ja
+Konstanz,Inselsaal,1,624581,,Inselsaal,Rathaus (K.RTH),sicher,importiert (ansorge_v_170),,ja
+Krakau,Sala Starego Teatru,1,624585,,Sala Starego Teatru,Rathaus (K.RTH),sicher,importiert (ansorge_v_172),,ja
+Krakau,Sala „Soko a“,1,624587,,Sala »Soko a«,Rathaus (K.RTH),sicher,importiert (ansorge_v_173),,ja
+Krefeld,Saal der Königsburg,1,624589,,Saal der Königsburg,Rathaus (K.RTH),sicher,importiert (ansorge_v_174),,ja
+Kreuzburg,Aula des Staats-Gymnasiums,1,624577,,Aula des Staats-Gymnasiums,Rathaus (K.RTH),sicher,importiert (ansorge_v_168),,ja
+Kristiania,Universitäts-Aula,2,624725,,Universitäts-Aula,Kirche (K.KRC),sicher,importiert (ansorge_v_242),,ja
+Kulmbach,im städtischen Vereinshaussaale,1,624591,,städtischen Vereinshaussaale,Rathaus (K.RTH),sicher,importiert (ansorge_v_175),,ja
+Köln,[Gürzenich],1,405813,,Gürzenich-Saal,Konzertsaal (K.KNZ),sicher,Name in Stadt,405813 Gürzenich-Saal [Konzertsaal (K.KNZ)] in Köln (1.00),
+Königsberg,Gebauhr-Saal der Stadthalle,1,624551,,Gebauhr-Saal der Stadthalle,Rathaus (K.RTH),sicher,importiert (ansorge_v_155),,ja
+Königsberg,Stadthalle Gebauhr-Saal,1,624547,,Stadthalle Gebauhrsaal,Rathaus (K.RTH),sicher,importiert (ansorge_v_153),,ja
+Königsberg,Stadthalle Gebauhrsaal,1,624547,,Stadthalle Gebauhrsaal,Rathaus (K.RTH),sicher,importiert (ansorge_v_153),,ja
+Königsberg,"Stadthalle, großer Saal",1,624549,,"Stadthalle, großer Saal",Rathaus (K.RTH),sicher,importiert (ansorge_v_154),,ja
+Königsberg,im Großen Saale der Stadthalle,1,624549,,"Stadthalle, großer Saal",Rathaus (K.RTH),sicher,importiert (ansorge_v_154),,ja
+Königsberg,im Saale der Börse,1,624553,,Saale der Börse,Rathaus (K.RTH),sicher,importiert (ansorge_v_156),,ja
+Köslin,Lüdtkescher Konzertsaal,1,624583,,Lüdtkescher Konzertsaal,Rathaus (K.RTH),sicher,importiert (ansorge_v_171),,ja
+Landeshut,im Saale zu den „Drei Bergen“,1,624557,,Saale zu den »Drei Bergen«,Rathaus (K.RTH),sicher,importiert (ansorge_v_158),,ja
+Landeshut in Schlesien,Hotel „Zum Raben“,1,624555,,Hotel »Zum Raben«,Rathaus (K.RTH),sicher,importiert (ansorge_v_157),,ja
+Landshut (Bayern),Martinsturnhalle,1,624595,,Martinsturnhalle,Rathaus (K.RTH),sicher,importiert (ansorge_v_177),,ja
+Langenbielau,im Saale des Gasthofs zum „Preußischen Hof“,1,624333,,Saale des Gasthofs zum »Preußischen Hof«,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_046),,ja
+Leipzig,Alberthalle,1,624601,,Alberthalle,Rathaus (K.RTH),sicher,importiert (ansorge_v_180),,ja
+Leipzig,Auguste Schmidt-Saal,1,624607,,Auguste Schmidt-Saal,Rathaus (K.RTH),sicher,importiert (ansorge_v_183),,ja
+Leipzig,Gewandhaus,1,405786,,Leipziger Gewandhaus,Konzerthaus,sicher,Name in Stadt,405786 Leipziger Gewandhaus [Konzerthaus] in Leipzig (1.00),
+Leipzig,Großer Festsaal des Zentraltheaters,1,624609,,Großer Festsaal des Zentraltheaters,Rathaus (K.RTH),sicher,importiert (ansorge_v_184),,ja
+Leipzig,Kaufhaus-Saal,1,624611,,Kaufhaus-Saal,Rathaus (K.RTH),sicher,importiert (ansorge_v_185),,ja
+Leipzig,Saal Blüthner (Weststraße 29),1,624613,,Saal Blüthner (Weststraße 29),Rathaus (K.RTH),sicher,importiert (ansorge_v_186),,ja
+Leipzig,Saal des Gewandhauses,3,405786,,Leipziger Gewandhaus,Konzerthaus,sicher,Name in Stadt,405786 Leipziger Gewandhaus [Konzerthaus] in Leipzig (0.90),
+Leipzig,Städtisches Kaufhaus,11,624599,,Städtisches Kaufhaus,Rathaus (K.RTH),sicher,importiert (ansorge_v_179),,ja
+Leipzig,im Saale des Alten Gewandhauses,1,405786,,Leipziger Gewandhaus,Konzerthaus,wahrscheinlich,Name in Stadt,405786 Leipziger Gewandhaus [Konzerthaus] in Leipzig (0.80),
+Leitmeritz,Turnhalle,2,624623,,Turnhalle,Rathaus (K.RTH),sicher,importiert (ansorge_v_191),,ja
+Lemberg,W Sali Tow. Muzycznego Ul. Chorazczyzna,1,624629,,W Sali Tow. Muzycznego Ul. Chorazczyzna,Rathaus (K.RTH),sicher,importiert (ansorge_v_194),,ja
+Lichterfelde,Aula des Realgymnasiums,1,624619,,Aula des Realgymnasiums,Rathaus (K.RTH),sicher,importiert (ansorge_v_189),,ja
+Liebau,Saal des Gasthofs „Zum Schwarzen Adler“,2,624627,,Saal des Gasthofs »Zum Schwarzen Adler«,Rathaus (K.RTH),sicher,importiert (ansorge_v_193),,ja
+Liegnitz,Schiesshaussaal,1,624597,,Schiesshaus,Rathaus (K.RTH),sicher,importiert (ansorge_v_178),,ja
+Liegnitz (Schlesien),Schiesshaus,1,624597,,Schiesshaus,Rathaus (K.RTH),sicher,importiert (ansorge_v_178),,ja
+Limbach,Hôtel Mannheim,1,624621,,Hôtel Mannheim,Rathaus (K.RTH),sicher,importiert (ansorge_v_190),,ja
+Liège,Salle du Conservatoire,1,624637,,Salle du Conservatoire,Rathaus (K.RTH),sicher,importiert (ansorge_v_198),,ja
+Lodz,Sala Filharmoniczna,1,624897,,Sala Filharmoniczna,Schloss (K.SLS),sicher,importiert (ansorge_v_328),,ja
+Lodz,Sala Filharmonji,2,624893,,Sala Filharmonji,Schloss (K.SLS),sicher,importiert (ansorge_v_326),,ja
+Lodz,Sala Koncertowa,2,624895,,Sala Koncertowa,Schloss (K.SLS),sicher,importiert (ansorge_v_327),,ja
+Luzern,Union-Saale,1,407218,,Saal des Hotel Union,Veranstaltungssaal,wahrscheinlich,Name in Stadt,407218 Saal des Hotel Union [Veranstaltungssaal] in Luzern (0.85),
+Lyck,Luisentheater,1,624631,,Luisentheater,Rathaus (K.RTH),sicher,importiert (ansorge_v_195),,ja
+Lyck,im Saale des Gemeindehauses,1,624633,,Saale des Gemeindehauses,Rathaus (K.RTH),sicher,importiert (ansorge_v_196),,ja
+Lübeck,Marmorsaal,1,624635,,Marmorsaal,Rathaus (K.RTH),sicher,importiert (ansorge_v_197),,ja
+Lübeck,Stadttheater,1,778,,Stadttheater [Lübeck],Theater (K.THE),sicher,Name in Stadt,778 Stadttheater [Lübeck] [Theater (K.THE)] in Lübeck (1.00),
+Magdeburg,Fürstenhof,1,624639,,Fürstenhof,Rathaus (K.RTH),sicher,importiert (ansorge_v_199),,ja
+Magdeburg,Grotrian Steinweg Saal der Stadtmission,1,624643,,Grotrian Steinweg Saal der Stadtmission,Rathaus (K.RTH),sicher,importiert (ansorge_v_201),,ja
+Magdeburg,Harmonie,1,407042,,Harmoniesaal,Veranstaltungsgebäude (K.VSB),sicher,Name in Stadt,407042 Harmoniesaal [Veranstaltungsgebäude (K.VSB)] in Magdeburg (1.00),
+Magdeburg,Kaufmännischer Verein,1,624645,,Kaufmännischer Verein,Rathaus (K.RTH),sicher,importiert (ansorge_v_202),,ja
+Magdeburg,Saal des „Fürstenhof “,1,624639,,Fürstenhof,Rathaus (K.RTH),sicher,importiert (ansorge_v_199),,ja
+Magdeburg,im Logenhause Ferdinand z. Gl.,2,624641,,Logenhause Ferdinand z. Gl.,Rathaus (K.RTH),sicher,importiert (ansorge_v_200),,ja
+Magdeburg,„Krystallpalast“,1,624647,,»Krystallpalast«,Rathaus (K.RTH),sicher,importiert (ansorge_v_203),,ja
+Malchin,Concert-Verein Malchin,1,624649,,Concert-Verein Malchin,Rathaus (K.RTH),sicher,importiert (ansorge_v_204),,ja
+Mannheim,Grossherzogliches Hoftheater,1,624653,,Grossherzogliches Hoftheater,Rathaus (K.RTH),sicher,importiert (ansorge_v_206),,ja
+Mannheim,Harmonie,1,624655,,Harmonie,Rathaus (K.RTH),sicher,importiert (ansorge_v_207),,ja
+Mannheim,Musensaal Rosengarten,2,624651,,Musensaal Rosengarten,Rathaus (K.RTH),sicher,importiert (ansorge_v_205),,ja
+Mannheim,im Concertsaale des Gr. Hoftheaters,1,624657,,Concertsaale des Gr. Hoftheaters,Rathaus (K.RTH),sicher,importiert (ansorge_v_208),,ja
+Marburg,im Museumssaale,1,624659,,Museumssaale,Rathaus (K.RTH),sicher,importiert (ansorge_v_209),,ja
+Montevideo,Teatro Solis,3,624661,,Teatro Solis,Rathaus (K.RTH),sicher,importiert (ansorge_v_210),,ja
+Moskau,Großer Saal,1,624665,,Großer Saal,Rathaus (K.RTH),sicher,importiert (ansorge_v_212),,ja
+Mährisch-Ostrau,Hotel National,1,624727,,Hotel National,Kirche (K.KRC),sicher,importiert (ansorge_v_243),,ja
+Müllheim,Hotel Römerbad,1,624669,,Hotel Römerbad,Rathaus (K.RTH),sicher,importiert (ansorge_v_214),,ja
+München,Bayerischer Hof,2,624671,,Bayerischer Hof,Rathaus (K.RTH),sicher,importiert (ansorge_v_215),,ja
+München,Bayrischer Hof,1,624675,,Bayrischer Hof,Rathaus (K.RTH),sicher,importiert (ansorge_v_217),,ja
+München,Festsaal Hotel Bayerischer Hof,2,624673,,Festsaal Hotel Bayerischer Hof,Rathaus (K.RTH),sicher,importiert (ansorge_v_216),,ja
+München,Odeon,5,405830,,Odeon [München],Konzertsaal (K.KNZ),sicher,Name in Stadt,405830 Odeon [München] [Konzertsaal (K.KNZ)] in München (1.00) | 255084 Odeon-Casino [Vergnügungseinrichtung] in München (0.85),
+München,Tonhalle,1,624677,,Tonhalle,Rathaus (K.RTH),sicher,importiert (ansorge_v_218),,ja
+München,Vier Jahreszeiten,2,625009,,Vier Jahreszeiten-Saal,Hotel (K.HTL),sicher,Name in Stadt,625009 Vier Jahreszeiten-Saal [Hotel (K.HTL)] in Hotel Vier Jahreszeiten (1.00) | 485 Hotel Vier Jahreszeiten [Hotel (K.HTL)] in München (0.90),
+Münster,Aula des Realgymnasiums,1,624679,,Aula des Realgymnasiums,Rathaus (K.RTH),sicher,importiert (ansorge_v_219),,ja
+Münster,Stadthalle,1,624681,,Stadthalle,Rathaus (K.RTH),sicher,importiert (ansorge_v_220),,ja
+Naumburg,im Rathhaus-Saale,1,624683,,Rathhaus-Saale,Rathaus (K.RTH),sicher,importiert (ansorge_v_221),,ja
+Neubrandenburg,Concert-Hause,1,624685,,Concert-Hause,Rathaus (K.RTH),sicher,importiert (ansorge_v_222),,ja
+New Haven,33 Wall Street,1,624687,,33 Wall Street,Rathaus (K.RTH),sicher,importiert (ansorge_v_223),,ja
+New Haven,Osborn Hall (Yale University series),1,624689,,Osborn Hall (Yale University series),Rathaus (K.RTH),sicher,importiert (ansorge_v_224),,ja
+New York,Academy of Music,2,407102,,Academy of Music,Veranstaltungsgebäude (K.VSB),sicher,Name in Stadt,407102 Academy of Music [Veranstaltungsgebäude (K.VSB)] in New York City (1.00),
+New York,Chickering Hall,1,624693,,Chickering Hall,Rathaus (K.RTH),sicher,importiert (ansorge_v_226),,ja
+New York,Metropolitan Opera House,1,624695,,Metropolitan Opera House,Rathaus (K.RTH),sicher,importiert (ansorge_v_227),,ja
+New York,Steinway Hall,17,624691,,Steinway Hall,Rathaus (K.RTH),sicher,importiert (ansorge_v_225),,ja
+Nitra,Koncertná sála upného domu,1,624699,,Koncertná sála upného domu,Rathaus (K.RTH),sicher,importiert (ansorge_v_229),,ja
+Nitra,upn Dom,1,624701,,upn Dom,Kirche (K.KRC),sicher,importiert (ansorge_v_230),,ja
+Nixdorf,Konzert-Saal,1,624703,,Konzert-Saal,Kirche (K.KRC),sicher,importiert (ansorge_v_231),,ja
+Nixdorf,Konzertsaal Kino Nixdorf-Mitte,1,624705,,Konzertsaal Kino Nixdorf-Mitte,Kirche (K.KRC),sicher,importiert (ansorge_v_232),,ja
+Nordhausen,Stadt-Theater,1,624707,,Stadt-Theater,Kirche (K.KRC),sicher,importiert (ansorge_v_233),,ja
+Nürnberg,Katharinenbau,1,624709,,Katharinenbau,Kirche (K.KRC),sicher,importiert (ansorge_v_234),,ja
+Nürnberg,Kulturverein,1,624711,,Kulturverein,Kirche (K.KRC),sicher,importiert (ansorge_v_235),,ja
+Nürnberg,Museum,1,624713,,Museum,Kirche (K.KRC),sicher,importiert (ansorge_v_236),,ja
+Oberleutensdorf,im Großen Saale des Vereinshauses,1,624625,,Großen Saale des Vereinshauses,Rathaus (K.RTH),sicher,importiert (ansorge_v_192),,ja
+Olmütz,Redoutensaal,1,624715,,Redoutensaal,Kirche (K.KRC),sicher,importiert (ansorge_v_237),,ja
+Olmütz,Städt. Redoutensaal,1,624717,,Städt. Redoutensaal,Kirche (K.KRC),sicher,importiert (ansorge_v_238),,ja
+Orange,"at the home of Henry B. Auchincloss, Llewellyn Park",1,624723,,"at the home of Henry B. Auchincloss, Llewellyn Park",Kirche (K.KRC),sicher,importiert (ansorge_v_241),,ja
+Pforzheim,Saalbau,1,624729,,Saalbau,Kirche (K.KRC),sicher,importiert (ansorge_v_244),,ja
+Pforzheim,Städtischer Saalbau,1,624731,,Städtischer Saalbau,Kirche (K.KRC),sicher,importiert (ansorge_v_245),,ja
+Philadelphia,Academy of Music,1,624733,,Academy of Music,Kirche (K.KRC),sicher,importiert (ansorge_v_246),,ja
+Philadelphia,Musical Fund Hall,1,624735,,Musical Fund Hall,Kirche (K.KRC),sicher,importiert (ansorge_v_247),,ja
+Pilsen,Großer Waldek-Saal,1,624737,,Großer Waldeksaal,Kirche (K.KRC),sicher,importiert (ansorge_v_248),,ja
+Pilsen,Großer Waldeksaal,1,624737,,Großer Waldeksaal,Kirche (K.KRC),sicher,importiert (ansorge_v_248),,ja
+Pilsen,Velk Valdek v sál,1,624739,,Velk Valdek v sál,Kirche (K.KRC),sicher,importiert (ansorge_v_249),,ja
+Pilsen,„Peklo“,1,624741,,»Peklo«,Kirche (K.KRC),sicher,importiert (ansorge_v_250),,ja
+Porto,Gil Vincente Saal,2,624743,,Gil Vincente Saal,Kirche (K.KRC),sicher,importiert (ansorge_v_251),,ja
+Posen,im Grossen Apollosaale,1,624753,,Grossen Apollosaale,Kirche (K.KRC),sicher,importiert (ansorge_v_256),,ja
+Potsdam,Grosser Sanssouci-Saal,1,49592,,Schloss Sanssouci,S.CSTL,sicher,Name in Stadt,49592 Schloss Sanssouci [S.CSTL] in Potsdam (1.00),
+Potsdam,Palast Barberini,2,624745,,Palast Barberini,Kirche (K.KRC),sicher,importiert (ansorge_v_252),,ja
+Poughkeepsie,Vassar College,1,624747,,Vassar College,Kirche (K.KRC),sicher,importiert (ansorge_v_253),,ja
+"Poughkeepsie, NY",Vassar Brothers Institue,1,624751,,Vassar Brothers Institue,Kirche (K.KRC),sicher,importiert (ansorge_v_255),,ja
+"Poughkeepsie, NY","Vassar College, School of Music",2,624749,,"Vassar College, School of Music",Kirche (K.KRC),sicher,importiert (ansorge_v_254),,ja
+Prag,Deutsches Landestheater,1,27,,Ständetheater,Theater (K.THE),sicher,Name in Stadt,27 Ständetheater [Theater (K.THE)] in Prag (1.00) | 407198 Königliches deutsches Landestheater [Veranstaltungsgebäude (K.VSB)] in Prag (0.85),
+Prag,Gemeindehaus Smetanasaal,6,624757,,Gemeindehaus Smetanasaal,Kirche (K.KRC),sicher,importiert (ansorge_v_258),,ja
+Prag,"Gemeindehaus, Smetanasaal",2,624757,,Gemeindehaus Smetanasaal,Kirche (K.KRC),sicher,importiert (ansorge_v_258),,ja
+Prag,Neues Deutsches Theater,1,91,,Neues Deutsches Theater,Theater (K.THE),sicher,Name in Stadt,91 Neues Deutsches Theater [Theater (K.THE)] in Prag (1.00),
+Prag,Produktenbörse,3,624761,,Produktenbörse,Kirche (K.KRC),sicher,importiert (ansorge_v_260),,ja
+Prag,Rudolfinum,5,624755,,Rudolfinum,Kirche (K.KRC),sicher,importiert (ansorge_v_257),,ja
+Prag,Rudolphinum,5,624755,,Rudolfinum,Kirche (K.KRC),sicher,importiert (ansorge_v_257),,ja
+Prag,Saal des „Hotel Zentral“,1,624763,,Saal des »Hotel Zentral«,Kirche (K.KRC),sicher,importiert (ansorge_v_261),,ja
+Prag,Smetanasaal,4,624759,,Smetanasaal,Kirche (K.KRC),sicher,importiert (ansorge_v_259),,ja
+Prag,[Rudolphinum],1,624755,,Rudolfinum,Kirche (K.KRC),sicher,importiert (ansorge_v_257),,ja
+Prag,„Bel Canto“,1,624765,,»Bel Canto«,Kirche (K.KRC),sicher,importiert (ansorge_v_262),,ja
+Providence,Amateur Dramatic Hall,1,624767,,Amateur Dramatic Hall,Kirche (K.KRC),sicher,importiert (ansorge_v_263),,ja
+Quedlinburg,Concert-Gesellschaft,1,624769,,Concert-Gesellschaft,Kirche (K.KRC),sicher,importiert (ansorge_v_264),,ja
+Reichenberg,Turnhalle,1,624615,,Turnhalle,Rathaus (K.RTH),sicher,importiert (ansorge_v_187),,ja
+Reichenberg,Volksgarten,1,183490,,Lesní divadlo Lidové sady,Veranstaltungsgebäude (K.VSB),wahrscheinlich,Name in Stadt,183490 Lesní divadlo Lidové sady [Veranstaltungsgebäude (K.VSB)] in Liberec (0.85),
+Reichenberg,im Schützenhaussaale,1,624617,,Schützenhaussaale,Rathaus (K.RTH),sicher,importiert (ansorge_v_188),,ja
+Rom,Deutscher Künstler-Verein,1,624771,,Deutscher Künstler-Verein,Kirche (K.KRC),sicher,importiert (ansorge_v_265),,ja
+Rom,"Sala del „Circolo Artistico Tedesco“, Palazzo Pacca (Piazza Campitelli)",1,624773,,"Sala del »Circolo Artistico Tedesco«, Palazzo Pacca (Piazza Campitelli)",Kirche (K.KRC),sicher,importiert (ansorge_v_266),,ja
+Saaz,Schießhaussaal,1,624899,,Schießhaussaal,Schloss (K.SLS),sicher,importiert (ansorge_v_329),,ja
+Salzwedel,Civilkasino,1,624775,,Civilkasino,Kirche (K.KRC),sicher,importiert (ansorge_v_267),,ja
+San Francisco,Grand Opera House,3,624777,,Grand Opera House,Kirche (K.KRC),sicher,importiert (ansorge_v_268),,ja
+San Francisco,Pioneer Hall,1,624779,,Pioneer Hall,Kirche (K.KRC),sicher,importiert (ansorge_v_269),,ja
+Schweinfurt,Saalbau,1,624781,,Saalbau,Kirche (K.KRC),sicher,importiert (ansorge_v_270),,ja
+Schwerin,Mecklenburgisches Staatstheater,1,624783,,Mecklenburgisches Staatstheater,Kirche (K.KRC),sicher,importiert (ansorge_v_271),,ja
+Sebnitz,Hotel Stadt Dresden,2,624785,,Hotel Stadt Dresden,Kirche (K.KRC),sicher,importiert (ansorge_v_272),,ja
+Spremberg,Gesellschaftshaus,1,624787,,Gesellschaftshaus,Kirche (K.KRC),sicher,importiert (ansorge_v_273),,ja
+Stettin,Evang. Vereinshaus,1,624803,,Evang. Vereinshaus,Kirche (K.KRC),sicher,importiert (ansorge_v_281),,ja
+Stettin,Evangelisches Vereinshaus,1,624805,,Evangelisches Vereinshaus,Kirche (K.KRC),sicher,importiert (ansorge_v_282),,ja
+Stettin,Konzerthaus,4,624801,,Konzerthaus,Kirche (K.KRC),sicher,importiert (ansorge_v_280),,ja
+Stettin,Turnhalle,1,624807,,Turnhalle,Kirche (K.KRC),sicher,importiert (ansorge_v_283),,ja
+Stettin,Verein junger Kaufleute,1,624809,,Verein junger Kaufleute,Kirche (K.KRC),sicher,importiert (ansorge_v_284),,ja
+Stettin,Vereinshaus,1,624811,,Vereinshaus,Kirche (K.KRC),sicher,importiert (ansorge_v_285),,ja
+Stettin,im Concerthause,1,624813,,Concerthause,Kirche (K.KRC),sicher,importiert (ansorge_v_286),,ja
+Stolp,Schützenhause,1,624815,,Schützenhause,Kirche (K.KRC),sicher,importiert (ansorge_v_287),,ja
+Stralsund,Hotel Bismarck,1,624789,,Hotel Bismarck,Kirche (K.KRC),sicher,importiert (ansorge_v_274),,ja
+Stralsund,Stadttheater,1,624791,,Stadttheater,Kirche (K.KRC),sicher,importiert (ansorge_v_275),,ja
+Stuttgart,Festsaal der Liederhalle,1,251766,,Kultur- und Kongresszentrum Liederhalle,S.OPRA,sicher,Name in Stadt,251766 Kultur- und Kongresszentrum Liederhalle [S.OPRA] in Stuttgart (0.90),
+Stuttgart,Kleines Theater,1,624793,,Kleines Theater,Kirche (K.KRC),sicher,importiert (ansorge_v_276),,ja
+Stuttgart,Konzertsaal Liederhalle,1,251766,,Kultur- und Kongresszentrum Liederhalle,S.OPRA,wahrscheinlich,Name in Stadt,251766 Kultur- und Kongresszentrum Liederhalle [S.OPRA] in Stuttgart (0.80),
+Stuttgart,Konzertsaal der Liederhalle,1,251766,,Kultur- und Kongresszentrum Liederhalle,S.OPRA,wahrscheinlich,Name in Stadt,251766 Kultur- und Kongresszentrum Liederhalle [S.OPRA] in Stuttgart (0.80),
+Stuttgart,Kunstgebäude,1,624795,,Kunstgebäude,Kirche (K.KRC),sicher,importiert (ansorge_v_277),,ja
+Stuttgart,Königsbausäle,1,624797,,Königsbausäle,Kirche (K.KRC),sicher,importiert (ansorge_v_278),,ja
+Stuttgart,Liederhalle,1,251766,,Kultur- und Kongresszentrum Liederhalle,S.OPRA,sicher,Name in Stadt,251766 Kultur- und Kongresszentrum Liederhalle [S.OPRA] in Stuttgart (1.00),
+Stuttgart,Württ. Hochschule für Musik,1,624799,,Württ. Hochschule für Musik,Kirche (K.KRC),sicher,importiert (ansorge_v_279),,ja
+Teplitz,Kaiserbad,1,624817,,Kaiserbad,Kirche (K.KRC),sicher,importiert (ansorge_v_288),,ja
+Teplitz-Schönau,Kaiserbad,6,624817,,Kaiserbad,Kirche (K.KRC),sicher,importiert (ansorge_v_288),,ja
+Teplitz-Schönau,Kaiserbad-Veranda,1,624819,,Kaiserbad-Veranda,Kirche (K.KRC),sicher,importiert (ansorge_v_289),,ja
+Teplitz-Schönau,Lindenhof,1,183493,,Lipový dvůr,Veranstaltungsgebäude (K.VSB),sicher,Name in Stadt,183493 Lipový dvůr [Veranstaltungsgebäude (K.VSB)] in Teplice (1.00),
+Teplitz-Schönau,Monopol-Theater,1,624821,,Monopol-Theater,Kirche (K.KRC),sicher,importiert (ansorge_v_290),,ja
+Teplitz-Schönau,Städt. Kurhaus,1,624823,,Städt. Kurhaus,Kirche (K.KRC),sicher,importiert (ansorge_v_291),,ja
+Teplitz-Schönau,Teplitzer Stadttheater,1,624825,,Teplitzer Stadttheater,Kirche (K.KRC),sicher,importiert (ansorge_v_292),,ja
+Trautenau,Deutsche Turnhalle,1,624827,,Deutsche Turnhalle,Kirche (K.KRC),sicher,importiert (ansorge_v_293),,ja
+Trautenau,Schiesshaussaal,1,624829,,Schiesshaussaal,Kirche (K.KRC),sicher,importiert (ansorge_v_294),,ja
+Trautenau,„Deutscher Verein“,1,624831,,»Deutscher Verein«,Kirche (K.KRC),sicher,importiert (ansorge_v_295),,ja
+Troppau,„Drei Hahnen“-Saal,1,624721,,»Drei Hahnen«-Saal,Kirche (K.KRC),sicher,importiert (ansorge_v_240),,ja
+Ulm,Saalbau,1,624833,,Saalbau,Kirche (K.KRC),sicher,importiert (ansorge_v_296),,ja
+Warmbrunn,Galerie Warmbrunn,1,624401,,Galerie Warmbrunn,Gastgewerbegebäude (K.GGW),sicher,importiert (ansorge_v_080),,ja
+Warschau,Filharmonja,2,624835,,Filharmonja,Kirche (K.KRC),sicher,importiert (ansorge_v_297),,ja
+Warschau,Philharmonie,2,624837,,Philharmonie,Kirche (K.KRC),sicher,importiert (ansorge_v_298),,ja
+Warschau,Warszawskie Towarzystwo Muzyczne [Warschauer Musikgesellschaft],1,624839,,Warszawskie Towarzystwo Muzyczne [Warschauer Musikgesellschaft],Kirche (K.KRC),sicher,importiert (ansorge_v_299),,ja
+Weimar,Armbrust-Schützen-Gesellschaft,1,624847,,Armbrust-Schützen-Gesellschaft,Kirche (K.KRC),sicher,importiert (ansorge_v_303),,ja
+Weimar,Deutsches Nationaltheater,1,624849,,Deutsches Nationaltheater,Kirche (K.KRC),sicher,importiert (ansorge_v_304),,ja
+Weimar,Erholung,2,624841,,Erholungssaal,Kirche (K.KRC),sicher,importiert (ansorge_v_300),,ja
+Weimar,Erholungs-Gesellschaft,1,624851,,Erholungs-Gesellschaft,Kirche (K.KRC),sicher,importiert (ansorge_v_305),,ja
+Weimar,Erholungssaal,3,624841,,Erholungssaal,Kirche (K.KRC),sicher,importiert (ansorge_v_300),,ja
+Weimar,Großer Erholungssaal,2,624841,,Erholungssaal,Kirche (K.KRC),sicher,importiert (ansorge_v_300),,ja
+Weimar,Großherzogl. Hof-Theater,2,624843,,Großherzogl. Hof-Theater,Kirche (K.KRC),sicher,importiert (ansorge_v_301),,ja
+Weimar,Großherzogl. Hoftheater,1,624843,,Großherzogl. Hof-Theater,Kirche (K.KRC),sicher,importiert (ansorge_v_301),,ja
+Weimar,Großherzogliche Musikschule,1,624853,,Großherzogliche Musikschule,Kirche (K.KRC),sicher,importiert (ansorge_v_306),,ja
+Weimar,Saal der Großherzoglichen Musikschule Nr. 2,1,624855,,Saal der Großherzoglichen Musikschule Nr. 2,Kirche (K.KRC),sicher,importiert (ansorge_v_307),,ja
+Weimar,Schloss[?],1,624857,,Schloss[?],Schloss (K.SLS),sicher,importiert (ansorge_v_308),,ja
+Weimar,[im Erholungssaale],1,624841,,Erholungssaal,Kirche (K.KRC),sicher,importiert (ansorge_v_300),,ja
+Weimar,im Erholungssaale,1,624841,,Erholungssaal,Kirche (K.KRC),sicher,importiert (ansorge_v_300),,ja
+Weimar,im Großen Erholungssaale,1,624841,,Erholungssaal,Kirche (K.KRC),sicher,importiert (ansorge_v_300),,ja
+Weimar,im Saale der Erholung,1,624841,,Erholungssaal,Kirche (K.KRC),sicher,importiert (ansorge_v_300),,ja
+Weimar,im Saale der Orchesterschule,1,624859,,Saale der Orchesterschule,Schloss (K.SLS),sicher,importiert (ansorge_v_309),,ja
+Weimar,im großen Stadthaussaale,1,624861,,großen Stadthaussaale,Schloss (K.SLS),sicher,importiert (ansorge_v_310),,ja
+Weimar,„Bei Graf Kessler“,2,624845,,»Bei Graf Kessler«,Kirche (K.KRC),sicher,importiert (ansorge_v_302),,ja
+Wien,Bösendorfer-Saal,8,4,,Bösendorfer-Saal,Veranstaltungsgebäude (K.VSB),sicher,Name in Stadt,"4 Bösendorfer-Saal [Veranstaltungsgebäude (K.VSB)] in I., Innere Stadt (1.00) | 405788 Salon Bösendorfer [Konzertsaal (K.KNZ)] in Herrengasse (0.85)",
+Wien,Bösendorfer-Saal [,2,4,,Bösendorfer-Saal,Veranstaltungsgebäude (K.VSB),sicher,Name in Stadt,"4 Bösendorfer-Saal [Veranstaltungsgebäude (K.VSB)] in I., Innere Stadt (1.00) | 405788 Salon Bösendorfer [Konzertsaal (K.KNZ)] in Herrengasse (0.85)",
+Wien,Ehrbar-Saal,1,92224,,Ehrbar-Saal,Konzertsaal (K.KNZ),sicher,Name in Stadt,92224 Ehrbar-Saal [Konzertsaal (K.KNZ)] in Mühlgasse (1.00),
+Wien,Festsaal des Ingenieur- und Architektenvereins,1,625065,,Festsaal des Ingenieur- und Architektenvereines,Volksbildungsanstalt (K.VBA),sicher,Name in Stadt,"625065 Festsaal des Ingenieur- und Architektenvereines [Volksbildungsanstalt (K.VBA)] in Österreichischer Ingenieur- und Architektenverein (0.98) | 168900 Österreichischer Ingenieur- und Architektenverein [Vereinslokal (K.VRN)] in I., Innere Stadt (0.80)",
+Wien,Festsaal des Niederösterreichischen Gewerbevereines,1,563,,Saal des Niederösterreichischen Gewerbevereins,Bürogebäude (K.BUR),sicher,Name in Stadt,563 Saal des Niederösterreichischen Gewerbevereins [Bürogebäude (K.BUR)] in Eschenbachgasse 11 (0.94),
+Wien,Hotel Continental,1,446,,Hotel Continental [Wien],Hotel (K.HTL),sicher,Name in Stadt,"446 Hotel Continental [Wien] [Hotel (K.HTL)] in II., Leopoldstadt (1.00)",
+Wien,Kleiner Musikvereins-Saal,2,289053,,Kleiner Musikvereinssaal,Konzertsaal (K.KNZ),unsicher,Name in Stadt,"289053 Kleiner Musikvereinssaal [Konzertsaal (K.KNZ)] in I., Innere Stadt (1.00) | 405742 Großer Musikvereinssaal [Konzertsaal (K.KNZ)] in Musikverein (1.00) | 516 Musikverein [Konzerthaus] in I., Innere Stadt (0.90)",
+Wien,Klub der Österreichischen Eisenbahnbeamten,1,300200,,Eisenbahnbeamtenclub,Veranstaltungsgebäude (K.VSB),wahrscheinlich,Name in Stadt,300200 Eisenbahnbeamtenclub [Veranstaltungsgebäude (K.VSB)] in Eschenbachgasse 11 (0.80),
+Wiesbaden,"Städt. Kurhaus, im grossen Konzertsaale",1,624863,,"Städt. Kurhaus, im grossen Konzertsaale",Schloss (K.SLS),sicher,importiert (ansorge_v_311),,ja
+Wilhelmshaven,im Saale der Gewerbeschule,1,624865,,Saale der Gewerbeschule,Schloss (K.SLS),sicher,importiert (ansorge_v_312),,ja
+Würzburg,Harmonie-Saal,6,624867,,Harmonie-Saal,Schloss (K.SLS),sicher,importiert (ansorge_v_313),,ja
+Würzburg,Harmoniesaal,3,624867,,Harmonie-Saal,Schloss (K.SLS),sicher,importiert (ansorge_v_313),,ja
+Würzburg,Harmoniesaal Steinway,1,624871,,Harmoniesaal Steinway,Schloss (K.SLS),sicher,importiert (ansorge_v_315),,ja
+Würzburg,Hutten-Saal,1,624873,,Hutten-Saal,Schloss (K.SLS),sicher,importiert (ansorge_v_316),,ja
+Würzburg,Schrannensaal,2,624869,,Schrannensaal,Schloss (K.SLS),sicher,importiert (ansorge_v_314),,ja
+Würzburg,Städt. Schrannen-Saal,1,624875,,Städt. Schrannen-Saal,Schloss (K.SLS),sicher,importiert (ansorge_v_317),,ja
+Zschopau,im k. Seminare,1,624877,,k. Seminare,Schloss (K.SLS),sicher,importiert (ansorge_v_318),,ja
+Zwickau,im Saale des Gewandhauses,2,624879,,Saale des Gewandhauses,Schloss (K.SLS),sicher,importiert (ansorge_v_319),,ja
+Zürich,Tonhalle Kleiner Saal,1,1134,,Kongresshaus Zürich,Konzertsaal (K.KNZ),unsicher,Name in Stadt,1134 Kongresshaus Zürich [Konzertsaal (K.KNZ)] in Zürich (1.00) | 405792 Tonhalle Zürich [Konzerthaus] in Zürich (1.00) | 625091 Kleiner Tonhalle-Saal [Volksbildungsanstalt (K.VBA)] in Tonhalle Zürich (1.00),
+[Berlin],„Bei Wersche“,1,624323,,»Bei Wersche«,Wohngebäude (K.WHS),sicher,importiert (ansorge_v_041),,ja
+[Frankfurt],Kleiner Saal des Saalbaues,3,407162,,Kleiner Saal des Saalbaues,Veranstaltungssaal,sicher,Name in Stadt,407162 Kleiner Saal des Saalbaues [Veranstaltungssaal] in Frankfurt am Main (1.00) | 407108 Großer Saal des Saalbaus [Veranstaltungsgebäude (K.VSB)] in Frankfurt am Main (0.94),
+[Hannover?],Aula,2,624517,,Aula,Rathaus (K.RTH),sicher,importiert (ansorge_v_138),,ja
+"[Hirschberg, Erzgebirge?]",Concerthause,1,624883,,Concerthause,Schloss (K.SLS),sicher,importiert (ansorge_v_321),,ja
+[Leipzig],Alberthalle des Kristallpalastes,1,624603,,Alberthalle des Kristallpalastes,Rathaus (K.RTH),sicher,importiert (ansorge_v_181),,ja
+[Leipzig],Alberthalle des Krystallpalastes,1,624605,,Alberthalle des Krystallpalastes,Rathaus (K.RTH),sicher,importiert (ansorge_v_182),,ja
+[Montreal],Queen’s Hall [Erschlossen. „The Mendelssohn Choir of Montreal“ (gegr. 1864) nutzte in den Jahren 1881–1890 die 1880 erbaute „Queen’s Hall“ für seine Konzerte],1,624663,,Queen’s Hall [Erschlossen. »The Mendelssohn Choir of Montreal« (gegr. 1864) nutzte in den Jahren 1881–1890 die 1880 erbaute »Queen’s Hall« für seine Konzerte],Rathaus (K.RTH),sicher,importiert (ansorge_v_211),,ja
+[Newark],74 Park Place,1,624697,,74 Park Place,Rathaus (K.RTH),sicher,importiert (ansorge_v_228),,ja
+"[Poughkeepsie, NY]","Vassar College, School of Music",1,624749,,"Vassar College, School of Music",Kirche (K.KRC),sicher,importiert (ansorge_v_254),,ja

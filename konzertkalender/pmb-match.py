@@ -94,7 +94,7 @@ def loose(s):
 
 def load_pmb(person_file, bibl_file):
     persons = {}
-    for _, el in ET.iterparse(person_file):
+    for _, el in (ET.iterparse(person_file) if person_file.exists() else ()):
         if el.tag != N + "person":
             continue
         pid = el.get(XID).split("__")[1]
@@ -384,6 +384,8 @@ def work_features(title):
         t = t[:m.start()] + " " + t[m.end():]
     words = set()
     genres = set()
+    # Abkürzungen mit Punkt ('Ungar.', 'Phant.'): gelten als Wortanfang ('ungar*')
+    abbrevs = {norm(x) for x in re.findall(r"\b([A-Za-zÄÖÜäöüßéè]{3,})\.", t)}
     for w in re.findall(r"[a-z0-9']+", norm(t.replace("-", " "))):
         if w in STOP or w.isdigit() or len(w) < 2:
             continue
@@ -391,7 +393,11 @@ def work_features(title):
         if g:
             genres.add(g)
         else:
-            words.add(w[:-1] if len(w) > 5 and w.endswith(("n", "s")) else w)
+            if w in abbrevs:
+                words.add(w + "*")
+            else:
+                words.add(w[:-1] if len(w) > 5 and w.endswith(("n", "s")) else w)
+
     f["words"], f["genres"] = words, genres
     return f
 
@@ -431,12 +437,17 @@ def work_score(pf, wf, ptitle, wtitle):
         score += 1
     pw, ww = pf["words"], wf["words"]
     if pw or ww:
-        inter = len(pw & ww)
-        jac = inter / len(pw | ww)
+        def same(x, y):
+            if x.endswith("*") or y.endswith("*"):   # Abkürzung: Wortanfang genügt
+                x, y = x.rstrip("*"), y.rstrip("*")
+                return x.startswith(y) or y.startswith(x)
+            return x == y
+        inter = sum(1 for x in pw if any(same(x, y) for y in ww))
+        jac = inter / (len(pw) + len(ww) - inter)
         if pw and not inter and score < 6:
             return None
         score += 4 * jac
-        if pw and ww and pw <= ww or ww <= pw and ww:
+        if pw and ww and (inter == len(pw) or inter == len(ww)):
             score += 1
     elif not pf["genres"] and not pf["op"]:
         return None
@@ -501,19 +512,24 @@ def collect(listevent):
     """Personen- und Werknennungen (mit Komponisten des Programmpunkts) zählen."""
     root = ET.parse(listevent).getroot()
     persons, works = Counter(), Counter()
-    for item in root.iter(N + "item"):
-        composers = []
-        seen_work = False
-        for rs in item.findall(N + "rs"):
-            txt = "".join(rs.itertext())
-            if rs.get("type") == "person":
-                if seen_work:      # neuer Komponist mitten im Punkt
-                    composers, seen_work = [], False
-                composers.append(txt)
-                persons[txt] += 1
-            elif rs.get("type") == "work":
-                seen_work = True
-                works[("/".join(composers), txt)] += 1
+    for ev in root.iter(N + "event"):
+        # 'Beethoven-Abend': Komponist für Programmpunkte ohne eigenen (wie html-to-listevent.py)
+        names = {"".join(rs.itertext())
+                 for rs in ev.findall(f"{N}desc/{N}desc[@type='anlass']/{N}rs[@type='person']")}
+        anlass_comp = names.pop() if len(names) == 1 else ""
+        for item in ev.iter(N + "item"):
+            composers = []
+            seen_work = False
+            for rs in item.findall(N + "rs"):
+                txt = "".join(rs.itertext())
+                if rs.get("type") == "person":
+                    if seen_work:      # neuer Komponist mitten im Punkt
+                        composers, seen_work = [], False
+                    composers.append(txt)
+                    persons[txt] += 1
+                elif rs.get("type") == "work":
+                    seen_work = True
+                    works[("/".join(composers) or anlass_comp, rs.get("n") or txt)] += 1
     return persons, works
 
 
@@ -533,6 +549,11 @@ def main():
 
     manual_p = read_manual(PERSON_CSV, lambda r: r["name"])
     rows, pid_of = [], {}
+    if not persons:   # ohne listPerson.xml: Personen unverändert aus pmb-personen.csv
+        with open(PERSON_CSV, encoding="utf-8") as f:
+            pid_of = {r["name"]: r["pmb"] for r in csv.DictReader(f)}
+        p_count = {}
+        print("listPerson.xml fehlt: Personen aus pmb-personen.csv übernommen")
     for name, n in sorted(p_count.items(), key=lambda x: (-x[1], x[0])):
         if name in manual_p:
             r = manual_p[name]
@@ -547,10 +568,11 @@ def main():
                  "manuell": ""}
         pid_of[name] = r["pmb"]
         rows.append(r)
-    with open(PERSON_CSV, "w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=PERSON_FIELDS)
-        w.writeheader()
-        w.writerows(rows)
+    if rows:
+        with open(PERSON_CSV, "w", encoding="utf-8", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=PERSON_FIELDS)
+            w.writeheader()
+            w.writerows(rows)
 
     manual_w = read_manual(WORK_CSV, lambda r: (r["komponisten"], r["werk"]))
     wrows = []
