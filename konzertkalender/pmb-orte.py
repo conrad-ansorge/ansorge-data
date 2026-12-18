@@ -39,12 +39,28 @@ VENUE_FIELDS = ["ort", "veranstaltungsort", "anzahl", "pmb", "temp_id", "pmb_nam
 NEW_FIELDS = ["pmb", "id", "name", "typ", "liegt_in_pmb", "liegt_in", "im_kalender", "anzahl",
               "konzerte", "anmerkung"]  # im_kalender: alle Schreibweisen, durch ' | ' getrennt
 
-# Siedlungen und Verwaltungseinheiten (GeoNames-Klassen P und A, PMB-Typen)
-SETTLEMENT_TYPE = re.compile(r"^(?:P\.|A\.ADM|A\.PCL)|Besiedelter Ort|Teil eines besiedelten|"
-                             r"Bezirk|Stadt|Gemeinde|^$")
-# Gebäude, Säle, Institutionen: alles, was keine Siedlung, Straße, Landschaft ist
-NOT_VENUE_TYPE = re.compile(r"^(?:P\.|A\.|T\.|H\.|L\.|N\.|V\.)|Straße|Platz|Bezirk|Besiedelt|"
-                            r"Bahnhof|Wohngebäude|Postamt|Berg|Tal|Insel|Land")
+# Ortstypen der PMB seit Dezember 2026: entity_type enthält den deutschen Namen
+# ('Ortschaft'), entity_type_geonames den GeoNames-Code ('P.PPL'); Typen, die GeoNames
+# nicht kennt (Bezirk, Schloss, Konzertsaal …), haben nur den Namen. Geprüft wird
+# deshalb der Code und nur bei Typen ohne Code der Name.
+# Siedlungen und Verwaltungseinheiten; auch Orte ohne Typ kommen in Frage
+SETTLEMENT_CODE = re.compile(r"P\.|A\.ADM|A\.PCL")
+SETTLEMENT_NAMES = {"", "Bezirk"}
+# keine Veranstaltungsorte: Siedlungen, Straßen, Plätze, Landschaften, Bahnhöfe,
+# Wohngebäude, Postämter; Vergnügungsparks bleiben möglich
+NOT_VENUE_CODE = re.compile(r"[APTHUVR]\.|L\.(?!AMUS$)|S\.(?:SQR|RSTN|HSE|PO)$")
+NOT_VENUE_NAMES = {"Bezirk", "Land", "Teil eines Landes", "Teil eines Kontinents",
+                   "eingemeindeter Ort", "Landschaftlicher Punkt"}
+
+
+def is_settlement(p):
+    return bool(SETTLEMENT_CODE.match(p["code"])) if p["code"] else p["typ"] in SETTLEMENT_NAMES
+
+
+def can_be_venue(p):
+    return not NOT_VENUE_CODE.match(p["code"]) if p["code"] else p["typ"] not in NOT_VENUE_NAMES
+
+
 # Ortsangaben im Kalender, die anders heißen als in der PMB (Kalender -> PMB-Name)
 ORT_ALIASES = {
     "cassel": "kassel", "coblenz": "koblenz", "cothen": "kothen", "buenos-aires": "buenos aires",
@@ -84,18 +100,18 @@ ORT_IDS = {
 }
 # Vorschlag für den PMB-Ortstyp eines neuen Veranstaltungsorts (erster Treffer gilt)
 VENUE_TYPES = [
-    (r"\bbei\b|Hauskonzert|\bHaus [A-Z]|Villa|Wohnung|home of", "Wohngebäude (K.WHS)"),
+    (r"\bbei\b|Hauskonzert|\bHaus [A-Z]|Villa|Wohnung|home of", "Wohngebäude"),
     (r"H[oô]tel|Hof\b|Gasthof|Gasthaus|Etablissement|Restaurant|Schützenhaus|Kasino|Casino",
-     "Gastgewerbegebäude (K.GGW)"),
-    (r"Theater|Oper|Schauspiel", "Theater (K.THE)"),
-    (r"Kirche|Dom\b|Münster\b", "Kirche (K.KRC)"),
-    (r"Schloss|Palais|Residenz", "Schloss (K.SLS)"),
+     "Gastgewerbegebäude"),
+    (r"Theater|Oper|Schauspiel", "Theater"),
+    (r"Kirche|Dom\b|Münster\b", "Kirche"),
+    (r"Schloss|Palais|Residenz", "Schloss"),
     (r"Aula|Universität|Gymnasium|Lyzeum|Schule|Hochschule|Conservatori|Konservatori|College|Seminar",
-     "Schule (K.SCH)"),
-    (r"Rathaus", "Rathaus (K.RTH)"),
-    (r"Sender|Rundfunk|Funkhaus", "Rundfunk"),
+     "Schule"),
+    (r"Rathaus", "Rathaus"),
+    (r"Sender|Rundfunk|Funkhaus", "Radiostation"),
     (r"Konzert|Konzer|Concert|Tonhalle|Musik|Philharmon|(?i:saal|säle|sale|halle|hall\b)",
-     "Konzertsaal (K.KNZ)"),
+     "Konzertsaal"),
 ]
 
 
@@ -103,7 +119,7 @@ def venue_type(name):
     for rx, t in VENUE_TYPES:
         if re.search(rx, name):
             return t
-    return "Veranstaltungsgebäude (K.VSB)"
+    return "Veranstaltungsgebäude"
 
 
 # Hinweise für die Liste der fehlenden Orte
@@ -161,12 +177,16 @@ def load_places(path):
         places[pid] = {
             "temp": temp.group(1) if temp else "",
             "names": list(dict.fromkeys(names)),
-            "typ": el.findtext(f"{N}desc[@type='entity_type']") or "",
+            "typ": (el.findtext(f"{N}desc[@type='entity_type']") or "").strip(),
+            "code": (el.findtext(f"{N}desc[@type='entity_type_geonames']") or "").strip(),
             "within": [w for w in within if w],
             "ansorge": "ansorge" in idno,
             "ids": sum(1 for k in idno if k != "pmb"),
         }
         el.clear()
+    if not any(p["code"] for p in places.values()):
+        sys.exit(f"{path}: keine Ortstypen mit entity_type_geonames, Export von vor Dezember 2026? "
+                 "Aktuell: https://pmb.acdh.oeaw.ac.at/media/listplace.xml")
     return places
 
 
@@ -180,12 +200,12 @@ class PlaceIndex:
                 self.by_name[norm(n)].add(pid)
                 # 'Halle (Saale)' auch als 'halle'; 'Josefov [Prag]' nicht als Stadt
                 base = norm(re.sub(r"\s*[(\[].*", "", n))
-                if base and SETTLEMENT_TYPE.search(p["typ"]):
+                if base and is_settlement(p):
                     self.by_name[base].add(pid)
             for w in p["within"]:
                 self.children[w].add(pid)
         self.settlement_names = sorted(k for k, v in self.by_name.items()
-                                       if any(SETTLEMENT_TYPE.search(places[x]["typ"]) for x in v))
+                                       if any(is_settlement(places[x]) for x in v))
 
     def descendants(self, pid, depth=4):
         out, front = set(), {pid}
@@ -202,7 +222,7 @@ class PlaceIndex:
     # ---------------------------------------------------------------- Orte --
     def settlement_rank(self, pid):
         p = self.P[pid]
-        t = p["typ"]
+        t = p["code"]
         r = 0
         if re.match(r"P\.PPL(?:C|G|A)$", t):
             r += 4.5   # Haupt- und Verwaltungssitze
@@ -210,11 +230,11 @@ class PlaceIndex:
             r += 4
         elif t == "A.ADM1":
             r += 3
-        elif t.startswith("P.PPL") or "Besiedelter Ort" in t:
+        elif t.startswith("P.PPL"):
             r += 3.5   # Stadt vor gleichnamiger Verwaltungseinheit
         elif t.startswith("A.ADM"):
             r += 1.5
-        elif t == "":
+        elif not p["typ"]:
             r += 0.5
         return r + min(p["ids"], 4) * 0.5 + min(len(self.children.get(pid, ())), 20) * 0.1 \
             + (1 if p["ansorge"] else 0)
@@ -240,7 +260,7 @@ class PlaceIndex:
         method = "Name"
         cands = set()
         for k in keys:
-            cands = {c for c in self.by_name.get(k, ()) if SETTLEMENT_TYPE.search(self.P[c]["typ"])}
+            cands = {c for c in self.by_name.get(k, ()) if is_settlement(self.P[c])}
             if cands:
                 if k != key:
                     method = "Variante"
@@ -248,7 +268,7 @@ class PlaceIndex:
         if not cands:
             close = difflib.get_close_matches(key, self.settlement_names, n=2, cutoff=0.88)
             for c in close:
-                cands |= {x for x in self.by_name[c] if SETTLEMENT_TYPE.search(self.P[x]["typ"])}
+                cands |= {x for x in self.by_name[c] if is_settlement(self.P[x])}
             method = "ähnlich (" + ", ".join(close) + ")"
         if not cands:
             return "", "", "kein Treffer", []
@@ -331,7 +351,7 @@ class PlaceIndex:
         pool = set()
         for c in city_ids:
             pool |= self.descendants(c)
-        pool = {p for p in pool if not NOT_VENUE_TYPE.search(self.P[p]["typ"])}
+        pool = {p for p in pool if can_be_venue(self.P[p])}
         scored = []
         for p in pool:
             s = max(self.venue_score(vt, n, text) for n in self.P[p]["names"])
@@ -434,6 +454,8 @@ def main():
     for o, n in sorted(orte.items(), key=lambda x: (-x[1], x[0])):
         if o in manual:
             r = manual[o] | {"anzahl": n}
+            if r["pmb"] in idx.P:
+                r["pmb_typ"] = idx.P[r["pmb"]]["typ"]
         else:
             pid, cert, method, cands = idx.match_ort(o)
             p = idx.P.get(pid, {})
@@ -467,6 +489,8 @@ def main():
                               "kandidaten": "", "manuell": "ja"}
         if (o, v) in manual:
             r = manual[(o, v)] | {"anzahl": n}
+            if r["pmb"] in idx.P:
+                r["pmb_typ"] = idx.P[r["pmb"]]["typ"]
         else:
             city = ort_id.get(o)
             if city and city not in idx.P:   # Ort neu in der PMB, noch nicht im Export
